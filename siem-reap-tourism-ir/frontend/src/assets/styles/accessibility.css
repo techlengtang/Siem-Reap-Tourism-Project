@@ -1,0 +1,14 @@
+:root {
+    --focus-indicator-color: var(--semantic-focus-light);
+}
+
+[data-focus-surface='dark'] {
+    --focus-indicator-color: var(--semantic-focus-dark);
+}
+
+:focus-visible {
+    outline: var(--focus-outline-width) solid var(--focus-indicator-color);
+    outline-offset: var(--focus-outline-offset);
+}
+
+/* Tailwind's sr-only utility supplies visually hidden, assistive-technology-readable text. */

@@ -1,0 +1,36 @@
+:root {
+    --duration-instant: 0ms;
+    --duration-fast: 120ms;
+    --duration-normal: 180ms;
+    --duration-medium: 240ms;
+    --duration-slow: 320ms;
+    --duration-entrance: 480ms;
+    --duration-hero-entrance: 600ms;
+    --motion-ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+    --motion-ease-out: cubic-bezier(0, 0, 0.2, 1);
+    --motion-ease-in: cubic-bezier(0.4, 0, 1, 1);
+    --motion-ease-gentle: cubic-bezier(0.22, 1, 0.36, 1);
+    --motion-button-pressed-scale: 0.98;
+    --motion-card-image-scale: 1.03;
+    --motion-card-arrow-offset: 3px;
+}
+
+@theme inline {
+    --ease-standard: var(--motion-ease-standard);
+    --ease-gentle: var(--motion-ease-gentle);
+}
+
+@utility duration-gentle {
+    transition-duration: var(--duration-normal);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :root {
+        --duration-fast: 0ms;
+        --duration-normal: 0ms;
+        --duration-medium: 0ms;
+        --duration-slow: 0ms;
+        --duration-entrance: 0ms;
+        --duration-hero-entrance: 0ms;
+    }
+}
