@@ -1,0 +1,996 @@
+destination_id,destination_name,url,status,reason,words,mentions,mode
+DEST047,Peung Tbal Rock Carvings,http://www.beyondangkor.org/index.php/Peung_Thbal,rejected,HTTP 403,0,0,
+DEST055,Angkor Centre for Conservation of Biodiversity,https://angkorcenter.org/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST001,Angkor Wat,https://angkorenterprise.gov.kh/temple/65,rejected,HTTP 404,0,0,
+DEST070,Angkor National Museum,https://angkornationalmuseum.com/contact-us/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST058,Angkor Wildlife and Aquarium,https://angkorwildlife.com/contact/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://apsaraauthority.gov.kh/museums/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST074,MGC Asian Traditional Textiles Museum,https://apsaraauthority.gov.kh/museums/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST025,Banteay Srei Temple,https://apsaraauthority.gov.kh/temples/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST010,East Mebon,https://apsaraauthority.gov.kh/temples/2/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST035,Krol Ko Temple,https://apsaraauthority.gov.kh/temples/2/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST040,Terrace of the Elephants,https://apsaraauthority.gov.kh/temples/2/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST052,Kbal Spean,https://apsaraauthority.gov.kh/temples/2/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST004,Baphuon Temple,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST010,East Mebon,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST012,Phimeanakas,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST014,Thommanon,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST015,Chau Say Tevoda,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST017,Baksei Chamkrong,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST024,West Mebon,https://archeoatlas.com/country/cambodia,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST073,War Museum Cambodia,https://armor.trackpads.com/museums/war-museum-cambodia/,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST036,Banteay Ampil,https://beyondangkor.org/index.php/Prasat_Banteay_Ampil_(Siem_Reap),rejected,HTTP 403,0,0,
+DEST031,Chau Srei Vibol,https://beyondangkor.org/index.php/Prasat_Chau_Srei_Vibol,rejected,HTTP 403,0,0,
+DEST082,Wat Svay Romeat,https://beyondangkor.org/index.php/Wat_Svay_Romiet,rejected,HTTP 403,0,0,
+DEST045,Spean Praptos Ancient Bridge,https://bridgeinfo.net/bridge/index.php?ID=208,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST089,Angkor Night Market,https://cambodia.worldplaces.me/places-in-siem-reap/25880071-angkor-night-market.html,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST064,Preah Dak Traditional Noodle Village,https://ctb.gov.kh/travel-tips/23,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST049,Phnom Dei,https://helloangkor.com/attractions/phnom-dei/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST076,Wat Thmei Killing Fields Memorial,https://helloangkor.com/attractions/wat-thmey/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST065,Kampong Phluk,https://mapcarta.com/16001206,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST054,Banteay Srei Butterfly Centre,https://mapcarta.com/N2600868472,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST096,Angkor Zipline,https://mapcarta.com/N4465963191,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST099,Heritage Walk,https://mapcarta.com/W1112098694,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST058,Angkor Wildlife and Aquarium,https://mapcarta.com/W1116228779,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST095,Angkor Eye Ferris Wheel,https://mapcarta.com/W1119983021,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST082,Wat Svay Romeat,https://mapcarta.com/W190678938,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST076,Wat Thmei Killing Fields Memorial,https://mapcarta.com/W279502654,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST085,Angkor Silk Farm,https://mapcarta.com/W397574961,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://mapcarta.com/W502755968,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST066,Chong Kneas,https://mapcarta.com/W614620846,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST100,Royal Residence of Siem Reap,https://mapcarta.com/W786233119,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST084,"Phare, The Cambodian Circus",https://maps.me/maps/country-brhraajaannaackr-kmbujaa/city-krungsiemraap-257838557/,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST028,Preah Ko Temple,https://midlifeglobetrotter.com/preah-ko/,rejected,request failed: ConnectTimeout,0,0,
+DEST057,Boeng Pearaing Bird Sanctuary,https://pearaing.com/tours,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST052,Kbal Spean,https://pisum.icgbio.ru/kosterin/pdf/kosterin_2020_butterflies.pdf,rejected,request failed: ConnectTimeout,0,0,
+DEST087,Prolung Khmer Pottery and Weaving Centre,https://prolungkhmer.wordpress.com/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST080,Wat Preah Prom Rath,https://showcasecambodia.com/watpreahpromrath/,rejected,HTTP 403,0,0,
+DEST069,Bakong My Village,https://siemreaplife.com/listing/bakong-my-village/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST093,Kandal Village Boutique and Art District,https://siemreaplife.com/listing/kandal-village-siem-reap/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST098,Royal Independence Gardens,https://siemreaplife.com/listing/royal-residence/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST100,Royal Residence of Siem Reap,https://siemreaplife.com/listing/royal-residence/,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST064,Preah Dak Traditional Noodle Village,https://siemreapwonder.com/worldtourtismday/thing-to-do/preah-dak-village&728,rejected,HTTP 526,0,0,
+DEST027,Bakong Temple,https://themapcambodia.com/en/siem-reap/bakong,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST004,Baphuon Temple,https://themapcambodia.com/en/siem-reap/baphuon,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST015,Chau Say Tevoda,https://themapcambodia.com/en/siem-reap/chau-say-tevoda,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST010,East Mebon,https://themapcambodia.com/en/siem-reap/east-mebon,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST040,Terrace of the Elephants,https://themapcambodia.com/en/siem-reap/elephant-terrace,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST012,Phimeanakas,https://themapcambodia.com/en/siem-reap/phimeanakas,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST014,Thommanon,https://themapcambodia.com/en/siem-reap/thommanon,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST067,Kampong Khleang,https://theroamingrenegades.com/siem-reap-floating-village-kampong-khleang-cambodia/,rejected,HTTP 401,0,0,
+DEST059,Angkor Botanical Garden,https://una.city/nbs/siem-reap/angkor-botanical-garden,rejected,HTTP 403,0,0,
+DEST046,Srah Damrei Elephant Rock Sculptures,https://visitcambodia.info/map/?lang=en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST047,Peung Tbal Rock Carvings,https://visitcambodia.info/map/?lang=en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST056,Trav Kod Lake,https://visitcambodia.info/map/?lang=en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST063,Anlong Thom Community-Based Eco-Tourism,https://www.agirpourlecambodge.org/en/phnom-kulen-ecotourism-project/,rejected,HTTP 403,0,0,
+DEST044,West Baray,https://www.ancient-history-sites.com/sites/west-baray/,rejected,HTTP 403,0,0,
+DEST001,Angkor Wat,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST002,Bayon Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST003,Ta Prohm Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST005,Preah Khan Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST006,Phnom Bakheng,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST007,Banteay Kdei,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST008,Neak Pean,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST009,Ta Som Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST010,East Mebon,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST011,Pre Rup Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST013,Ta Keo Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST015,Chau Say Tevoda,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST016,Prasat Kravan,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST017,Baksei Chamkrong,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST021,Banteay Prei,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST023,Ta Nei Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST035,Krol Ko Temple,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST039,Srah Srang,https://www.angkorenterprise.gov.kh/en,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST001,Angkor Wat,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST002,Bayon Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST003,Ta Prohm Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST004,Baphuon Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST005,Preah Khan Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST006,Phnom Bakheng,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST007,Banteay Kdei,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST008,Neak Pean,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST009,Ta Som Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST010,East Mebon,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST011,Pre Rup Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST012,Phimeanakas,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST013,Ta Keo Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST014,Thommanon,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST015,Chau Say Tevoda,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST016,Prasat Kravan,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST017,Baksei Chamkrong,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST018,Preah Palilay,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST019,Tep Pranam,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST020,Prasat Suor Prat,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST021,Banteay Prei,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST022,Prasat Prei,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST023,Ta Nei Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST024,West Mebon,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST025,Banteay Srei Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST026,Beng Mealea Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST027,Bakong Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST028,Preah Ko Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST029,Lolei Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST030,Banteay Samre,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST035,Krol Ko Temple,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST038,Angkor Thom,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST039,Srah Srang,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST040,Terrace of the Elephants,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST041,Terrace of the Leper King,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST042,Victory Gate of Angkor Thom,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST043,South Gate of Angkor Thom,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST052,Kbal Spean,https://www.angkorenterprise.gov.kh/en/available-tickets,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST006,Phnom Bakheng,https://www.britannica.com/place/Phnom-Bakheng,rejected,HTTP 403,0,0,
+DEST013,Ta Keo Temple,https://www.britannica.com/place/Ta-Keo,rejected,HTTP 403,0,0,
+DEST002,Bayon Temple,https://www.britannica.com/topic/the-Bayon,rejected,HTTP 403,0,0,
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.cambodiacleancity.gov.kh/uploads/doc/English_Tourism_Development_Master_Plan_Siem_Reap_2021-2035.pdf,rejected,request failed: ConnectionError,0,0,
+DEST001,Angkor Wat,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST002,Bayon Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST003,Ta Prohm Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST004,Baphuon Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST005,Preah Khan Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST006,Phnom Bakheng,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST007,Banteay Kdei,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST008,Neak Pean,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST009,Ta Som Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST010,East Mebon,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST011,Pre Rup Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST012,Phimeanakas,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST013,Ta Keo Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST014,Thommanon,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST015,Chau Say Tevoda,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST016,Prasat Kravan,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST017,Baksei Chamkrong,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST018,Preah Palilay,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST019,Tep Pranam,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST020,Prasat Suor Prat,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST021,Banteay Prei,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST022,Prasat Prei,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST023,Ta Nei Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST024,West Mebon,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST025,Banteay Srei Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST027,Bakong Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST028,Preah Ko Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST029,Lolei Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST030,Banteay Samre,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST035,Krol Ko Temple,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST038,Angkor Thom,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST039,Srah Srang,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST040,Terrace of the Elephants,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST041,Terrace of the Leper King,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST042,Victory Gate of Angkor Thom,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST043,South Gate of Angkor Thom,https://www.darwinfoundation.org/en/documents/778/Gal%C3%A1pagos_Tourism_Management_Report_English_FINAL.pdf,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST067,Kampong Khleang,https://www.geonames.org/search.html?country=KH&q=Kampong+Siem&startRow=0,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST089,Angkor Night Market,https://www.greeneratravel.com/Angkor-Night-Market.html,rejected,request failed: ConnectTimeout,0,0,
+DEST070,Angkor National Museum,https://www.hotelinmap.com/country/kh/museum/,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST072,Cambodia Landmine Museum,https://www.hotelinmap.com/country/kh/museum/,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST067,Kampong Khleang,https://www.khmerlookup.com/destinations/siem-reap/kampong-khleang,rejected,HTTP 403,0,0,
+DEST100,Royal Residence of Siem Reap,https://www.lonelyplanet.com/points-of-interest/royal-residence/1391212,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST042,Victory Gate of Angkor Thom,https://www.openstreetmap.org/node/13411326534,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST078,Preah Ang Thom,https://www.openstreetmap.org/node/642009938,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST021,Banteay Prei,https://www.openstreetmap.org/node/9664941845,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST051,Kulen Waterfall,https://www.openstreetmap.org/node/999293694,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST018,Preah Palilay,https://www.openstreetmap.org/way/194606858,rejected,blocked domain (off-topic / no prose / Wikipedia),0,0,
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.pearaing.org/menu.aspx?/=65&/tour-package.html,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST029,Lolei Temple,https://www.pilgrimmap.com/site/lolei,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.siemreapwonder.com/km/things-to-do/pea-reaing-community,rejected,HTTP 526,0,0,
+DEST069,Bakong My Village,https://www.siemreapwonder.com/tl/thing-to-do/bakong-my-village&350,rejected,HTTP 526,0,0,
+DEST077,Tani Ceramics Museum,"https://www.thefreelibrary.com/Angkor+Ceramic+Museum+at+Tani+Village,+Khmer+Ceramic+Industrial+Site...-a0703371637",rejected,HTTP 403,0,0,
+DEST070,Angkor National Museum,https://www.tourismcambodia.com/travelguides/provinces/siem-reap/what-to-see/426_angkor-national-museum.htm,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST075,APOPO Visitor Center,https://www.visitkohrong.com/apopo-visitor-centre-siem-reap/,rejected,HTTP 403,0,0,
+DEST050,Phnom Kulen National Park,https://www.wanderlustdesigners.com/kulen-mountains/,rejected,request failed: SSLError,0,0,
+DEST006,Phnom Bakheng,https://www.wmf.org/projects/phnom-bakheng,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST009,Ta Som Temple,https://www.wmf.org/projects/ta-som-temple,rejected,page empty after cleaning (JS-rendered or boilerplate only),0,0,
+DEST021,Banteay Prei,https://apsaraauthority.gov.kh/2021/08/04/banteay-prei-2/,rejected,page empty after template removal,0,0,
+DEST007,Banteay Kdei,https://themapcambodia.com/en/siem-reap/banteay-kdei,rejected,page empty after template removal,0,0,
+DEST009,Ta Som Temple,https://themapcambodia.com/en/siem-reap/ta-som,rejected,page empty after template removal,0,0,
+DEST044,West Baray,https://themapcambodia.com/en/siem-reap/west-baray,rejected,page empty after template removal,0,0,
+DEST017,Baksei Chamkrong,https://visitcambodia.info/places/baksei-chamkrong/,rejected,page empty after template removal,0,0,
+DEST007,Banteay Kdei,https://visitcambodia.info/places/banteay-kdei/,rejected,page empty after template removal,0,0,
+DEST042,Victory Gate of Angkor Thom,http://anniehoa.com/Cambodia/Siam-Reap/Temples/Victory/index.html,accepted,,488,16,dedicated
+DEST090,Made in Cambodia Market,https://aidventuro.com/attractions/siem-reap/made-in-cambodia-market,accepted,,181,4,dedicated
+DEST094,Road 60 Night Market,https://airial.travel/attractions/cambodia/krong-siem-reap/road-60-night-market-RKtr1FhK,accepted,,717,21,dedicated
+DEST004,Baphuon Temple,https://angkor-thom.org/baphuon/,accepted,,931,20,dedicated
+DEST043,South Gate of Angkor Thom,https://angkor-thom.org/gates/,accepted,,882,2,dedicated
+DEST048,Peung Komnou Rock Reliefs,https://angkor-travels.com/html/PeungKomnoutour.php,accepted,,296,3,dedicated
+DEST006,Phnom Bakheng,https://angkoratlas.com/temples/phnom-bakheng/,accepted,,528,5,dedicated
+DEST016,Prasat Kravan,https://angkoratlas.com/temples/prasat-kravan/,accepted,,488,2,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://angkoreye.com/,accepted,,515,8,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://angkoreye.com/about/,accepted,,345,8,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://angkoreye.com/faq/,accepted,,492,20,dedicated
+DEST033,Phnom Krom Temple,https://angkorfocus.com/about-cambodia/cambodia-temple-guide/phnom-krom.html,accepted,,487,11,dedicated
+DEST022,Prasat Prei,https://angkorfocus.com/about-cambodia/cambodia-temple-guide/prasat-prei.html,accepted,,123,2,dedicated
+DEST066,Chong Kneas,https://angkorfocus.com/siem-reap-attractions/chong-kneas-floating-village.html,accepted,,513,7,dedicated
+DEST091,Noon Night Market,https://angkorfocus.com/siem-reap-shopping-nightlife-web-directory/noon-night-market.html,accepted,,472,15,dedicated
+DEST070,Angkor National Museum,https://angkornationalmuseum.com/,accepted,,138,4,dedicated
+DEST070,Angkor National Museum,https://angkornationalmuseum.com/about-us/,accepted,,274,10,dedicated
+DEST070,Angkor National Museum,https://angkornationalmuseum.com/faq/,accepted,,83,2,dedicated
+DEST002,Bayon Temple,https://angkorwat-guide.com/what-to-see/bayon-temple/,accepted,,1290,27,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://angkorwildlife.com/,accepted,,761,6,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://angkorwildlife.com/bookings/,accepted,,90,2,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://angkorwildlife.com/main-attractions/,accepted,,317,0,dedicated
+DEST096,Angkor Zipline,https://angkorzipline.com/,accepted,,932,6,dedicated
+DEST096,Angkor Zipline,https://angkorzipline.com/about/,accepted,,257,4,dedicated
+DEST096,Angkor Zipline,https://angkorzipline.com/tours/,accepted,,124,1,dedicated
+DEST075,APOPO Visitor Center,https://apopo.org/rats-vs-landmines-a-stop-at-the-apopo-visitor-center-in-cambodia/,accepted,,614,25,dedicated
+DEST075,APOPO Visitor Center,https://apopo.org/support-us/apopo-visitor-center/,accepted,,357,25,dedicated
+DEST075,APOPO Visitor Center,https://apopo.org/who-we-are/our-history/,accepted,,6015,206,shared
+DEST001,Angkor Wat,https://apsaraauthority.gov.kh/2021/06/14/angkor-wat/,accepted,,222,6,dedicated
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://apsaraauthority.gov.kh/2021/06/15/preah-norodom-sihanouk-angkor-museum/,accepted,,431,4,dedicated
+DEST038,Angkor Thom,https://apsaraauthority.gov.kh/2021/07/03/angkor-thom/,accepted,,250,4,dedicated
+DEST042,Victory Gate of Angkor Thom,https://apsaraauthority.gov.kh/2021/07/03/angkor-thom/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST043,South Gate of Angkor Thom,https://apsaraauthority.gov.kh/2021/07/03/angkor-thom/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST077,Tani Ceramics Museum,https://apsaraauthority.gov.kh/2021/07/12/angkor-ceramics-museum-tani/,accepted,,292,2,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://apsaraauthority.gov.kh/2021/07/15/mgc-asian-traditional-textiles-museum/,accepted,,379,10,dedicated
+DEST019,Tep Pranam,https://apsaraauthority.gov.kh/2021/07/26/tep-pranom-pagoda-2/,accepted,,125,7,dedicated
+DEST027,Bakong Temple,https://apsaraauthority.gov.kh/2021/08/03/bakong/,accepted,,190,2,dedicated
+DEST017,Baksei Chamkrong,https://apsaraauthority.gov.kh/2021/08/03/baksei-chamkrong/,accepted,,156,3,dedicated
+DEST007,Banteay Kdei,https://apsaraauthority.gov.kh/2021/08/03/banteay-kdei-2/,accepted,,153,1,dedicated
+DEST025,Banteay Srei Temple,https://apsaraauthority.gov.kh/2021/08/04/banteay-srei/,accepted,,180,4,dedicated
+DEST004,Baphuon Temple,https://apsaraauthority.gov.kh/2021/08/04/baphuon/,accepted,,245,3,dedicated
+DEST002,Bayon Temple,https://apsaraauthority.gov.kh/2021/08/05/bayon/,accepted,,207,4,dedicated
+DEST026,Beng Mealea Temple,https://apsaraauthority.gov.kh/2021/08/05/beng-mealea/,accepted,,203,3,dedicated
+DEST031,Chau Srei Vibol,https://apsaraauthority.gov.kh/2021/08/05/chau-srei-vibol/,accepted,,100,6,dedicated
+DEST010,East Mebon,https://apsaraauthority.gov.kh/2021/08/05/east-mebon/,accepted,,229,1,dedicated
+DEST052,Kbal Spean,https://apsaraauthority.gov.kh/2021/08/05/kbal-spean/,accepted,,189,5,dedicated
+DEST035,Krol Ko Temple,https://apsaraauthority.gov.kh/2021/08/06/krol-ko/,accepted,,86,6,dedicated
+DEST029,Lolei Temple,https://apsaraauthority.gov.kh/2021/08/06/lolei/,accepted,,196,3,dedicated
+DEST008,Neak Pean,https://apsaraauthority.gov.kh/2021/08/09/neak-pean/,accepted,,203,3,dedicated
+DEST012,Phimeanakas,https://apsaraauthority.gov.kh/2021/08/09/phimeanakas/,accepted,,197,3,dedicated
+DEST006,Phnom Bakheng,https://apsaraauthority.gov.kh/2021/08/09/phnom-bakheng/,accepted,,205,7,dedicated
+DEST032,Phnom Bok Temple,https://apsaraauthority.gov.kh/2021/08/09/phnom-bok/,accepted,,120,6,dedicated
+DEST033,Phnom Krom Temple,https://apsaraauthority.gov.kh/2021/08/09/phnom-krom/,accepted,,245,3,dedicated
+DEST016,Prasat Kravan,https://apsaraauthority.gov.kh/2021/08/12/prasat-kravan/,accepted,,249,3,dedicated
+DEST011,Pre Rup Temple,https://apsaraauthority.gov.kh/2021/08/12/pre-rup-temple/,accepted,,220,5,dedicated
+DEST005,Preah Khan Temple,https://apsaraauthority.gov.kh/2021/08/12/preah-khan-temple/,accepted,,170,7,dedicated
+DEST028,Preah Ko Temple,https://apsaraauthority.gov.kh/2021/08/12/preah-ko-temple/,accepted,,226,4,dedicated
+DEST039,Srah Srang,https://apsaraauthority.gov.kh/2021/08/12/sras-srang/,accepted,,199,7,dedicated
+DEST013,Ta Keo Temple,https://apsaraauthority.gov.kh/2021/08/12/ta-keo-temple/,accepted,,186,2,dedicated
+DEST003,Ta Prohm Temple,https://apsaraauthority.gov.kh/2021/08/12/ta-prohm/,accepted,,217,2,dedicated
+DEST009,Ta Som Temple,https://apsaraauthority.gov.kh/2021/08/12/ta-som/,accepted,,70,5,dedicated
+DEST040,Terrace of the Elephants,https://apsaraauthority.gov.kh/2021/08/13/elephant-terrace/,accepted,,199,2,dedicated
+DEST041,Terrace of the Leper King,https://apsaraauthority.gov.kh/2021/08/13/terrace-of-the-leper-king/,accepted,,81,5,dedicated
+DEST037,Prasat Wat Athvea,https://apsaraauthority.gov.kh/2021/08/13/wat-athvea/,accepted,,98,8,dedicated
+DEST024,West Mebon,https://apsaraauthority.gov.kh/2021/08/13/west-mebon-temple/,accepted,,102,4,dedicated
+DEST059,Angkor Botanical Garden,https://apsaraauthority.gov.kh/2021/08/25/angkor-botanical-garden/,accepted,,160,6,dedicated
+DEST014,Thommanon,https://apsaraauthority.gov.kh/2022/01/20/chaussay-devata-temple/,accepted,,194,2,dedicated
+DEST015,Chau Say Tevoda,https://apsaraauthority.gov.kh/2022/01/20/chaussay-devata-temple/,linked,identical to DEST014-D1 (one copy kept),0,4,dedicated
+DEST018,Preah Palilay,https://apsaraauthority.gov.kh/2022/01/20/preah-palilay-temple/,accepted,,108,8,dedicated
+DEST077,Tani Ceramics Museum,https://apsaraauthority.gov.kh/2022/05/11/សារមន្ទីរកុលាលភាជន៍អង្/,accepted,,521,10,dedicated
+DEST019,Tep Pranam,https://apsaraauthority.gov.kh/2023/07/19/organizing-the-visiting-circuits-in-angkor-thom/,rejected,only list-style paragraphs mention destination,0,2,shared
+DEST040,Terrace of the Elephants,https://apsaraauthority.gov.kh/2023/07/19/organizing-the-visiting-circuits-in-angkor-thom/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST041,Terrace of the Leper King,https://apsaraauthority.gov.kh/2023/07/19/organizing-the-visiting-circuits-in-angkor-thom/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST001,Angkor Wat,https://apsaraauthority.gov.kh/2024/06/26/the-beauty-of-angkor-wat,accepted,,103,3,dedicated
+DEST033,Phnom Krom Temple,https://apsaraauthority.gov.kh/2025/07/09/restores-brick-temple-in-southeast-corner-of-phnom-krom-temple/,accepted,,263,6,dedicated
+DEST001,Angkor Wat,https://apsaraauthority.gov.kh/2025/10/31/implementation-of-new-circuits-at-some-temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST003,Ta Prohm Temple,https://apsaraauthority.gov.kh/2025/10/31/implementation-of-new-circuits-at-some-temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST008,Neak Pean,https://apsaraauthority.gov.kh/2025/10/31/implementation-of-new-circuits-at-some-temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST014,Thommanon,https://apsaraauthority.gov.kh/2025/10/31/implementation-of-new-circuits-at-some-temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST033,Phnom Krom Temple,https://apsaraauthority.gov.kh/2025/10/31/implementation-of-new-circuits-at-some-temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST027,Bakong Temple,https://apsaraauthority.gov.kh/2025/11/17/conservation-and-restoration-of-brick-temples-in-the-roluos-area/,accepted,,107,4,shared
+DEST028,Preah Ko Temple,https://apsaraauthority.gov.kh/2025/11/17/conservation-and-restoration-of-brick-temples-in-the-roluos-area/,rejected,only list-style paragraphs mention destination,0,3,shared
+DEST029,Lolei Temple,https://apsaraauthority.gov.kh/2025/11/17/conservation-and-restoration-of-brick-temples-in-the-roluos-area/,linked,identical to DEST027-D2 (one copy kept),0,4,shared
+DEST059,Angkor Botanical Garden,https://apsaraauthority.gov.kh/2025/11/25/angkor-botanical-garden-a-center-for-rare-flora-and-fauna/,accepted,,265,14,dedicated
+DEST020,Prasat Suor Prat,https://apsaraauthority.gov.kh/2026/06/08/place-of-judgment-according-to-faith/,accepted,,511,10,dedicated
+DEST012,Phimeanakas,https://apsaraauthority.gov.kh/2026/06/22/phimeanakas-temple/,accepted,,505,8,dedicated
+DEST031,Chau Srei Vibol,https://apsaraauthority.gov.kh/?p=6160,rejected,duplicate content,0,6,dedicated
+DEST023,Ta Nei Temple,https://apsaraauthority.gov.kh/?p=6933,accepted,,199,4,dedicated
+DEST015,Chau Say Tevoda,https://apsaraauthority.gov.kh/category/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST018,Preah Palilay,https://apsaraauthority.gov.kh/category/temples/,rejected,too little relevant text after cleaning,0,1,shared
+DEST024,West Mebon,https://apsaraauthority.gov.kh/category/temples/,rejected,too little relevant text after cleaning,0,1,shared
+DEST001,Angkor Wat,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST002,Bayon Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST003,Ta Prohm Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST004,Baphuon Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST005,Preah Khan Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST006,Phnom Bakheng,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST007,Banteay Kdei,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST008,Neak Pean,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST009,Ta Som Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST010,East Mebon,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST011,Pre Rup Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST012,Phimeanakas,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST013,Ta Keo Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST014,Thommanon,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST015,Chau Say Tevoda,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST016,Prasat Kravan,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST017,Baksei Chamkrong,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST018,Preah Palilay,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST019,Tep Pranam,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST020,Prasat Suor Prat,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST021,Banteay Prei,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST022,Prasat Prei,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST023,Ta Nei Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST024,West Mebon,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST025,Banteay Srei Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST027,Bakong Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST028,Preah Ko Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST029,Lolei Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST030,Banteay Samre,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST035,Krol Ko Temple,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST038,Angkor Thom,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST039,Srah Srang,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST040,Terrace of the Elephants,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST041,Terrace of the Leper King,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST042,Victory Gate of Angkor Thom,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST043,South Gate of Angkor Thom,https://apsaraauthority.gov.kh/our-work/tourism-info/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST023,Ta Nei Temple,https://apsaraauthority.gov.kh/temples-new/5/,rejected,page never names destination (1 mentions),0,1,dedicated
+DEST016,Prasat Kravan,https://apsaraauthority.gov.kh/temples/3/,accepted,,380,2,dedicated
+DEST035,Krol Ko Temple,https://apsaraauthority.gov.kh/wp-content/uploads/2024/12/TDP-for-Angkor-2021-2035-final.pdf,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST086,Artisans Angkor City Workshops,https://artisansangkor.com/,accepted,,68,1,dedicated
+DEST085,Angkor Silk Farm,https://artisansangkor.com/visit-us/,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST086,Artisans Angkor City Workshops,https://artisansangkor.com/visit-us/,accepted,,170,1,dedicated
+DEST085,Angkor Silk Farm,https://artisansangkor.com/visit-us/angkor-silk-farm/,accepted,,95,0,dedicated
+DEST086,Artisans Angkor City Workshops,https://artisansangkor.com/visit-us/siem-reap/,accepted,,66,1,dedicated
+DEST051,Kulen Waterfall,https://asiaeyestravel.com/kulen-waterfall-siem-reap,accepted,,734,38,dedicated
+DEST007,Banteay Kdei,https://asiaforvisitors.com/cambodia/angkor/angkor-wat/banteaykdei/,accepted,,396,5,dedicated
+DEST061,Prey Kbal Teuk Community Forest,https://asiafuture.online/knowledge-base/kbal-teuk-community-forest/,accepted,,653,41,dedicated
+DEST019,Tep Pranam,https://asiafuture.online/knowledge-base/tep-pranam-temple/,accepted,,596,12,dedicated
+DEST052,Kbal Spean,https://audiala.com/en/cambodia/siem-reap-municipality/kbal-spean,accepted,,869,19,dedicated
+DEST035,Krol Ko Temple,https://audiala.com/en/cambodia/siem-reap-municipality/krol-ko,accepted,,800,17,dedicated
+DEST002,Bayon Temple,https://bayon-temple.org/history/,accepted,,1169,36,dedicated
+DEST075,APOPO Visitor Center,https://booking.apopo.org/,accepted,,390,19,dedicated
+DEST086,Artisans Angkor City Workshops,https://camboarts.com/arts/artisans-angkor-craft-centre/,accepted,,230,7,dedicated
+DEST085,Angkor Silk Farm,https://camboarts.com/arts/artisans-angkor-silk-farm-puok/,accepted,,271,2,dedicated
+DEST096,Angkor Zipline,https://cambodia-travelpartner.com/experience/angkor-zipline/,accepted,,109,1,dedicated
+DEST067,Kampong Khleang,https://cambodia-travelpartner.com/experience/kampong-khleang/,accepted,,151,4,dedicated
+DEST053,Kulen Elephant Forest,https://cambodia-travelpartner.com/experience/kulen-elephant-forest/,accepted,,148,6,dedicated
+DEST090,Made in Cambodia Market,https://cambodia-travelpartner.com/experience/made-in-cambodia-market/,accepted,,158,8,dedicated
+DEST045,Spean Praptos Ancient Bridge,https://cambodia-travelpartner.com/experience/spean-praptos-kampong-kdei/,accepted,,154,8,dedicated
+DEST073,War Museum Cambodia,https://cambodia-travelpartner.com/experience/war-museum-cambodia/,accepted,,341,6,dedicated
+DEST027,Bakong Temple,https://cambodiabiking.com/bakong-temple/,accepted,,634,32,dedicated
+DEST030,Banteay Samre,https://cambodiabiking.com/banteay-samre-temple/,accepted,,580,10,dedicated
+DEST066,Chong Kneas,https://cambodiabiking.com/chong-khneas-floating-village/,accepted,,382,7,dedicated
+DEST029,Lolei Temple,https://cambodiabiking.com/lolei-temple/,accepted,,537,16,dedicated
+DEST047,Peung Tbal Rock Carvings,https://cambodiabiking.com/peung-tbal-phnom-kulen/,accepted,,521,10,dedicated
+DEST028,Preah Ko Temple,https://cambodiabiking.com/preah-ko-temple/,accepted,,562,18,dedicated
+DEST046,Srah Damrei Elephant Rock Sculptures,https://cambodiabiking.com/srah-damrei-phnom-kulen/,accepted,,546,10,dedicated
+DEST082,Wat Svay Romeat,https://cambodiabiking.com/wat-svay-romeat-pagoda/,accepted,,497,18,dedicated
+DEST044,West Baray,https://cambodiabiking.com/west-baray/,accepted,,703,10,dedicated
+DEST070,Angkor National Museum,https://cambodiago.com/destinations/siem-reap/angkor-national-museum/,accepted,,387,8,dedicated
+DEST089,Angkor Night Market,https://cambodiago.com/destinations/siem-reap/angkor-night-market/,accepted,,281,8,dedicated
+DEST085,Angkor Silk Farm,https://cambodiago.com/destinations/siem-reap/angkor-silk-farm/,accepted,,366,4,dedicated
+DEST067,Kampong Khleang,https://cambodiago.com/destinations/siem-reap/kampong-khleang/,accepted,,363,8,dedicated
+DEST065,Kampong Phluk,https://cambodiago.com/destinations/siem-reap/kompong-phluk/,accepted,,466,6,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://cambodiago.com/destinations/siem-reap/mgc-asian-traditional-textiles-museum/,accepted,,334,6,dedicated
+DEST084,"Phare, The Cambodian Circus",https://cambodiago.com/destinations/siem-reap/phare-cambodian-circus/,accepted,,358,11,dedicated
+DEST088,Old Market (Phsar Chas),https://cambodiago.com/destinations/siem-reap/psar-chas-old-market/,accepted,,320,8,dedicated
+DEST025,Banteay Srei Temple,https://cambodiahandbook.com/banteay-srei-guide/,accepted,,997,10,dedicated
+DEST005,Preah Khan Temple,https://cambodiahandbook.com/preah-khan-guide/,accepted,,1203,16,dedicated
+DEST003,Ta Prohm Temple,https://cambodiahandbook.com/ta-prohm-guide/,accepted,,1097,14,dedicated
+DEST024,West Mebon,https://cambodiahandbook.com/west-mebon-guide/,accepted,,755,10,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://cambodiajeep.com/siem-reap-aquarium/,accepted,,382,10,dedicated
+DEST066,Chong Kneas,https://cambodiakingdom.com/community-tourism/chong-khneas,accepted,,663,6,dedicated
+DEST088,Old Market (Phsar Chas),https://cambodiakingdom.com/destinations/siem-reap/old-market-area,accepted,,730,14,dedicated
+DEST079,Wat Bo,https://cambodiakingdom.com/destinations/siem-reap/wat-bo,accepted,,604,19,dedicated
+DEST089,Angkor Night Market,https://cambodiakingdom.com/food/night-markets/siem-reap,accepted,,1191,20,dedicated
+DEST091,Noon Night Market,https://cambodiakingdom.com/food/night-markets/siem-reap,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST015,Chau Say Tevoda,https://cambodiakingdom.com/temples/chau-say-tevoda,accepted,,182,2,dedicated
+DEST008,Neak Pean,https://cambodiakingdom.com/temples/neak-pean,accepted,,393,4,dedicated
+DEST012,Phimeanakas,https://cambodiakingdom.com/temples/phimeanakas,accepted,,211,2,dedicated
+DEST006,Phnom Bakheng,https://cambodiakingdom.com/temples/phnom-bakheng,accepted,,400,11,dedicated
+DEST032,Phnom Bok Temple,https://cambodiakingdom.com/temples/phnom-bok,accepted,,219,3,dedicated
+DEST033,Phnom Krom Temple,https://cambodiakingdom.com/temples/prasat-phnom-krom,accepted,,218,3,dedicated
+DEST020,Prasat Suor Prat,https://cambodiakingdom.com/temples/prasat-suor-prat,accepted,,179,4,dedicated
+DEST005,Preah Khan Temple,https://cambodiakingdom.com/temples/preah-khan,accepted,,343,6,dedicated
+DEST018,Preah Palilay,https://cambodiakingdom.com/temples/preah-palilay,accepted,,162,3,dedicated
+DEST013,Ta Keo Temple,https://cambodiakingdom.com/temples/ta-keo,accepted,,209,3,dedicated
+DEST003,Ta Prohm Temple,https://cambodiakingdom.com/temples/ta-prohm,accepted,,557,8,dedicated
+DEST009,Ta Som Temple,https://cambodiakingdom.com/temples/ta-som,accepted,,311,5,dedicated
+DEST037,Prasat Wat Athvea,https://cambodiakingdom.com/temples/wat-athvea,accepted,,185,5,dedicated
+DEST088,Old Market (Phsar Chas),https://cambodiakingdom.com/things-to-do/shopping/old-market,accepted,,297,10,dedicated
+DEST063,Anlong Thom Community-Based Eco-Tourism,https://cambodianess.com/article/ancient-sites-natural-beauty-and-local-flavor-explore-anlong-thom-video,accepted,,137,5,dedicated
+DEST077,Tani Ceramics Museum,https://cambodianess.com/article/angkor-ceramic-museum-spotlights-legacy-of-angkorian-ceramic-industry,accepted,,392,6,dedicated
+DEST036,Banteay Ampil,https://cambodianess.com/article/banteay-ampil-a-well-preserved-12th-century-temple-of-angkor,accepted,,286,5,dedicated
+DEST049,Phnom Dei,https://cambodianess.com/article/phnom-dei-temple-a-rarely-visited-12th-century-time-portal-photo-story,accepted,,661,6,dedicated
+DEST063,Anlong Thom Community-Based Eco-Tourism,https://cambodianess.com/article/tourism-private-sector-initiatives-introduced-for-phnom-kulens-trail-and-lesser-visited-sites,accepted,,1115,2,dedicated
+DEST002,Bayon Temple,https://cambodiarecipe.com/bayon-temple-visitors-guide/,accepted,,2419,69,dedicated
+DEST092,Phsar Leu Thom Thmey,https://cambodiarecipe.com/phsar-leu-thom-tmey-siem-reap-market-guide/,accepted,,2178,18,dedicated
+DEST059,Angkor Botanical Garden,https://cambodiaspirit.com/place/angkor-botanical-gardens/,accepted,,217,6,dedicated
+DEST017,Baksei Chamkrong,https://cambodiaspirit.com/place/baksei-chamkrong-temple/,accepted,,228,5,dedicated
+DEST036,Banteay Ampil,https://cambodiaspirit.com/place/banteay-ampil-temple/,accepted,,160,2,dedicated
+DEST021,Banteay Prei,https://cambodiaspirit.com/place/banteay-prei/,accepted,,163,2,dedicated
+DEST004,Baphuon Temple,https://cambodiaspirit.com/place/baphuon-temple/,accepted,,284,8,dedicated
+DEST015,Chau Say Tevoda,https://cambodiaspirit.com/place/chau-say-tevoda/,accepted,,257,2,dedicated
+DEST031,Chau Srei Vibol,https://cambodiaspirit.com/place/chau-srei-vibol/,accepted,,282,2,dedicated
+DEST090,Made in Cambodia Market,https://cambodiaspirit.com/place/made-in-cambodia-market/,accepted,,249,6,dedicated
+DEST032,Phnom Bok Temple,https://cambodiaspirit.com/place/phnom-bok/,accepted,,281,2,dedicated
+DEST028,Preah Ko Temple,https://cambodiaspirit.com/place/preah-ko-temple/,accepted,,238,4,dedicated
+DEST018,Preah Palilay,https://cambodiaspirit.com/place/preah-palilay/,accepted,,287,2,dedicated
+DEST098,Royal Independence Gardens,https://cambodiaspirit.com/place/royal-independence-gardens/,accepted,,236,6,dedicated
+DEST043,South Gate of Angkor Thom,https://cambodiaspirit.com/place/south-gate-angkor-thom/,rejected,page never names destination (1 mentions),0,1,dedicated
+DEST039,Srah Srang,https://cambodiaspirit.com/place/sras-srang/,accepted,,158,3,dedicated
+DEST020,Prasat Suor Prat,https://cambodiaspirit.com/place/suor-prat/,accepted,,235,3,dedicated
+DEST080,Wat Preah Prom Rath,https://cambodiaspirit.com/place/wat-preah-prom-rath/,accepted,,136,4,dedicated
+DEST056,Trav Kod Lake,https://cambodiawonder.com/en/things-to-do/angkor-wat-is-a-famous-unesco-world-heritage-site/trav-kod-eco-tourism-community-association,accepted,,692,5,dedicated
+DEST064,Preah Dak Traditional Noodle Village,https://cambodiawonder.com/en/things-to-do/historical-cultural-sites/preah-dak-village,accepted,,229,10,dedicated
+DEST046,Srah Damrei Elephant Rock Sculptures,https://cambodiawonder.com/en/things-to-do/historical-cultural-sites/srah-damrei,accepted,,187,5,dedicated
+DEST019,Tep Pranam,https://cambodiawonder.com/en/things-to-do/historical-cultural-sites/wat-tep-pranam,accepted,,415,16,dedicated
+DEST093,Kandal Village Boutique and Art District,https://cambodiawonder.com/en/things-to-do/markets-shopping-centers/kandal-village,accepted,,197,11,dedicated
+DEST094,Road 60 Night Market,https://cambodiawonder.com/en/things-to-do/markets-shopping-centers/street-60m-night-market-ផ្សាររាត្រីផ្លូវ៦០ម៉ែត្រ,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST059,Angkor Botanical Garden,https://cambodiawonder.com/en/things-to-do/play-learn-explore/angkor-botanical-garden,accepted,,339,6,dedicated
+DEST069,Bakong My Village,https://cambodiawonder.com/km/things-to-do/play-learn-explore/bakong-my-village,accepted,,937,29,dedicated
+DEST098,Royal Independence Gardens,https://cambodiawonder.com/km/things-to-do/play-learn-explore/royal-independence-gardens,accepted,,351,10,dedicated
+DEST016,Prasat Kravan,https://cambotours.com/prasat-kravan.html,accepted,,574,12,dedicated
+DEST053,Kulen Elephant Forest,https://crowsnestretreats.com/cambodia/siem-reap/kulen-elephant-sanctuary/,accepted,,1133,19,dedicated
+DEST003,Ta Prohm Temple,https://culturalheritageonline.com/places/ta-prohm/,accepted,,1173,15,dedicated
+DEST045,Spean Praptos Ancient Bridge,https://darlengcambodia.com/kampong-kdei-bridge-visiting-cambodias-ancient-spean-praptos/,accepted,,546,14,dedicated
+DEST059,Angkor Botanical Garden,https://darlengcambodia.com/siem-reap-botanical-garden/,accepted,,800,12,dedicated
+DEST044,West Baray,https://darlengcambodia.com/west-baray-siem-reap/,accepted,,494,8,dedicated
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://destinations.ai/angkor-wat/archaeological-museum/preah-norodom-sihanouk-angkor-museum/,accepted,,837,20,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://destinations.ai/angkor-wat/attractions/mgc-asian-traditional-textiles-museum/,accepted,,822,8,dedicated
+DEST042,Victory Gate of Angkor Thom,https://destinations.ai/angkor-wat/attractions/victory-gate/,accepted,,820,16,dedicated
+DEST073,War Museum Cambodia,https://destinations.ai/angkor-wat/attractions/war-museum-cambodia/,accepted,,1016,6,dedicated
+DEST065,Kampong Phluk,https://destinationsiemreap.com/kompong-pluk-tour/,accepted,,2612,25,dedicated
+DEST059,Angkor Botanical Garden,https://easy-cambodia.com/en/places/angkor-botanical-garden-siem-reap/,accepted,,131,2,dedicated
+DEST077,Tani Ceramics Museum,https://easy-cambodia.com/en/places/angkor-ceramic-museum-at-tani/,accepted,,113,6,dedicated
+DEST075,APOPO Visitor Center,https://easy-cambodia.com/en/places/apopo-visitor-center/,accepted,,135,9,dedicated
+DEST098,Royal Independence Gardens,https://easy-cambodia.com/en/places/jardins-royaux-de-l-independance/,accepted,,119,2,dedicated
+DEST090,Made in Cambodia Market,https://easy-cambodia.com/en/places/made-in-cambodia-market-siem-reap/,accepted,,140,5,dedicated
+DEST073,War Museum Cambodia,https://easy-cambodia.com/en/places/war-museum-cambodia-siem-reap/,accepted,,137,2,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://easy-cambodia.com/en/places/wat-thmey-killing-fields-siem-reap/,accepted,,118,3,dedicated
+DEST064,Preah Dak Traditional Noodle Village,https://escapefromcity.com/destination/cambodia/siem-reap/preah-dak-village,accepted,,299,11,dedicated
+DEST085,Angkor Silk Farm,https://eurasietravel.com/en/cambodia/siem-reap/angkor-silk-farm-puok-district,accepted,,195,1,dedicated
+DEST099,Heritage Walk,https://getoccupi.com/malls/the-heritage-walk,accepted,,549,10,dedicated
+DEST098,Royal Independence Gardens,https://gggi.org/wp-content/uploads/2025/01/assessment-Khmer-and-English-combined.pdf,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST050,Phnom Kulen National Park,https://gosiemreaplocals.com/guides/kulen-mountain-siem-reap/,accepted,,1822,12,dedicated
+DEST003,Ta Prohm Temple,https://gotokh.com/ta-prohm-temple-guide-history-ancient-trees-best-time-to-visit/,accepted,,1339,37,dedicated
+DEST093,Kandal Village Boutique and Art District,https://gotrexo.com/guide/riverside-kandal-village-siem-reap-guide/,accepted,,837,19,dedicated
+DEST093,Kandal Village Boutique and Art District,https://grantourismotravels.com/kandal-village-siem-reap/,accepted,,1411,29,dedicated
+DEST031,Chau Srei Vibol,https://helloangkor.com/?p=11750,accepted,,1886,15,dedicated
+DEST059,Angkor Botanical Garden,https://helloangkor.com/attractions/angkor-botanical-garden/,accepted,,332,8,dedicated
+DEST085,Angkor Silk Farm,https://helloangkor.com/attractions/angkor-silk-farm/,accepted,,283,3,dedicated
+DEST042,Victory Gate of Angkor Thom,https://helloangkor.com/attractions/angkor-thom-thvear-chey/,accepted,,977,24,dedicated
+DEST043,South Gate of Angkor Thom,https://helloangkor.com/attractions/angkor-thom-thvear-tonle-om/,accepted,,1613,9,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://helloangkor.com/attractions/angkor-wildlife-aquarium/,accepted,,828,18,dedicated
+DEST036,Banteay Ampil,https://helloangkor.com/attractions/banteay-ampil-pr/,accepted,,1412,6,dedicated
+DEST031,Chau Srei Vibol,https://helloangkor.com/attractions/chau-srei-vibol-pr/,rejected,duplicate content,0,15,dedicated
+DEST052,Kbal Spean,https://helloangkor.com/attractions/kbal-spean/,accepted,,2049,10,dedicated
+DEST068,Me Chrey,https://helloangkor.com/attractions/mechrey-floating-village/,accepted,,323,5,dedicated
+DEST048,Peung Komnou Rock Reliefs,https://helloangkor.com/attractions/peung-komnou/,accepted,,453,5,dedicated
+DEST047,Peung Tbal Rock Carvings,https://helloangkor.com/attractions/peung-tbal/,accepted,,605,3,dedicated
+DEST049,Phnom Dei,https://helloangkor.com/attractions/phnom-dei-i/,accepted,,389,8,dedicated
+DEST078,Preah Ang Thom,https://helloangkor.com/attractions/preah-thom/,accepted,,568,7,dedicated
+DEST046,Srah Damrei Elephant Rock Sculptures,https://helloangkor.com/attractions/srah-damrei/,accepted,,1076,13,dedicated
+DEST077,Tani Ceramics Museum,https://helloangkor.com/attractions/tani/,accepted,,60,4,dedicated
+DEST040,Terrace of the Elephants,https://helloangkor.com/attractions/terrace-of-the-elephants/,accepted,,1670,9,dedicated
+DEST082,Wat Svay Romeat,https://helloangkor.com/attractions/wat-svay-romiet/,accepted,,74,4,dedicated
+DEST014,Thommanon,https://hindumandiryatra.com/article/thommanon,accepted,,656,14,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://icm-corp.com/angkor-wildlife-aquarium-story/,accepted,,406,19,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://ilovesiemreap.com/preah-ang-chek-preah-ang-chorm-shrine-siem-reap/,accepted,,591,10,dedicated
+DEST084,"Phare, The Cambodian Circus",https://introducingcambodia.com/phare-the-cambodian-circus-show-in-siem-reap/,accepted,,2252,30,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://journeycambodia.com/angkor-eye-ferris-wheel-in-siem-reap/,accepted,,1694,42,dedicated
+DEST066,Chong Kneas,https://journeycambodia.com/chong-khneas-boat-tour-and-countryside-experience/,accepted,,2158,19,dedicated
+DEST035,Krol Ko Temple,https://justsiemreap.com/temple-guide/Krol-Ko/,accepted,,599,17,dedicated
+DEST017,Baksei Chamkrong,https://justsiemreap.com/temple-guide/baksei-chamkrong/,accepted,,714,11,dedicated
+DEST007,Banteay Kdei,https://justsiemreap.com/temple-guide/banteay-kdei/,accepted,,973,14,dedicated
+DEST021,Banteay Prei,https://justsiemreap.com/temple-guide/banteay-prei/,accepted,,476,6,dedicated
+DEST025,Banteay Srei Temple,https://justsiemreap.com/temple-guide/banteay-srei/,accepted,,1022,20,dedicated
+DEST015,Chau Say Tevoda,https://justsiemreap.com/temple-guide/chau-say-tevoda/,accepted,,652,9,dedicated
+DEST010,East Mebon,https://justsiemreap.com/temple-guide/east-mebon/,accepted,,670,12,dedicated
+DEST029,Lolei Temple,https://justsiemreap.com/temple-guide/lolei/,accepted,,881,20,dedicated
+DEST008,Neak Pean,https://justsiemreap.com/temple-guide/neak-pean/,accepted,,897,16,dedicated
+DEST012,Phimeanakas,https://justsiemreap.com/temple-guide/phimeanakas/,accepted,,890,10,dedicated
+DEST033,Phnom Krom Temple,https://justsiemreap.com/temple-guide/phnom-krom/,accepted,,827,14,dedicated
+DEST016,Prasat Kravan,https://justsiemreap.com/temple-guide/prasat-kravan/,accepted,,896,29,dedicated
+DEST022,Prasat Prei,https://justsiemreap.com/temple-guide/prasat-prei/,accepted,,499,10,dedicated
+DEST020,Prasat Suor Prat,https://justsiemreap.com/temple-guide/prasat-suor-prat/,accepted,,815,12,dedicated
+DEST018,Preah Palilay,https://justsiemreap.com/temple-guide/preah-palilay/,accepted,,791,15,dedicated
+DEST039,Srah Srang,https://justsiemreap.com/temple-guide/srah-srang/,accepted,,519,11,dedicated
+DEST013,Ta Keo Temple,https://justsiemreap.com/temple-guide/ta-keo/,accepted,,893,26,dedicated
+DEST009,Ta Som Temple,https://justsiemreap.com/temple-guide/ta-som/,accepted,,786,16,dedicated
+DEST019,Tep Pranam,https://justsiemreap.com/temple-guide/tep-pranam/,accepted,,553,11,dedicated
+DEST041,Terrace of the Leper King,https://justsiemreap.com/temple-guide/terrace-of-the-leper-king/,accepted,,695,8,dedicated
+DEST014,Thommanon,https://justsiemreap.com/temple-guide/thommanon/,accepted,,675,12,dedicated
+DEST037,Prasat Wat Athvea,https://justsiemreap.com/temple-guide/wat-athvea/,accepted,,700,24,dedicated
+DEST072,Cambodia Landmine Museum,https://justsiemreap.com/things-to-do/attractions/cambodia-landmine-museum/,accepted,,722,22,dedicated
+DEST098,Royal Independence Gardens,https://justsiemreap.com/things-to-do/attractions/royal-independence-gardens-royal-residence/,accepted,,1423,5,dedicated
+DEST100,Royal Residence of Siem Reap,https://justsiemreap.com/things-to-do/attractions/royal-independence-gardens-royal-residence/,linked,identical to DEST098-D4 (one copy kept),0,4,dedicated
+DEST065,Kampong Phluk,https://kampong-phluk.org/,accepted,,1385,18,dedicated
+DEST065,Kampong Phluk,https://kampongphluk.org/,accepted,,545,7,dedicated
+DEST065,Kampong Phluk,https://kampongphluktour.com/,accepted,,1755,17,dedicated
+DEST067,Kampong Khleang,https://kompongkhleang.org/,accepted,,453,9,dedicated
+DEST017,Baksei Chamkrong,https://kshetram.org/temple/baksei-chamkrong/,accepted,,140,1,dedicated
+DEST015,Chau Say Tevoda,https://kshetram.org/temple/chau-say-tevoda/,accepted,,97,3,dedicated
+DEST053,Kulen Elephant Forest,https://kulenforest.asia/,accepted,,750,14,dedicated
+DEST053,Kulen Elephant Forest,https://kulenforest.asia/about/,accepted,,218,4,dedicated
+DEST053,Kulen Elephant Forest,https://kulenforest.asia/tours/,accepted,,93,2,dedicated
+DEST051,Kulen Waterfall,https://kulenwaterfall.com/,accepted,,582,10,dedicated
+DEST092,Phsar Leu Thom Thmey,https://merrytravelasia.com/pshar-leu-market/,accepted,,390,7,dedicated
+DEST094,Road 60 Night Market,https://merrytravelasia.com/street-60-siem-reap/,accepted,,186,9,dedicated
+DEST015,Chau Say Tevoda,https://minicoys.com/chau-say-tevoda/,accepted,,1619,14,dedicated
+DEST086,Artisans Angkor City Workshops,https://mytravelfactory.com/attractions/artisans-angkor-silk-farm-and-workshops/,accepted,,1684,11,dedicated
+DEST073,War Museum Cambodia,https://mytravelfactory.com/attractions/war-museum-cambodia/,accepted,,1520,34,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://mytravelfactory.com/cambodia/attractions/wat-thmey-memorial-siem-reap,accepted,,1569,24,dedicated
+DEST030,Banteay Samre,https://naratravelnotes.com/banteay-samre-temple/,accepted,,2172,26,dedicated
+DEST025,Banteay Srei Temple,https://naratravelnotes.com/banteay-srei-temple/,accepted,,2461,37,dedicated
+DEST033,Phnom Krom Temple,https://naratravelnotes.com/phnom-krom-temple-siem-reap/,accepted,,600,8,dedicated
+DEST011,Pre Rup Temple,https://naratravelnotes.com/pre-rup-temple-siem-reap/,accepted,,2545,40,dedicated
+DEST041,Terrace of the Leper King,https://naratravelnotes.com/terrace-of-the-leper-king/,accepted,,1828,8,dedicated
+DEST050,Phnom Kulen National Park,https://national-parks.org/cambodia/phnom-kulen/,accepted,,2921,99,dedicated
+DEST081,Wat Damnak,https://nottouristanymore.com/places/wat-damnak-siem-reap,accepted,,360,5,dedicated
+DEST081,Wat Damnak,https://opentravelguide.com/cambodia/siem-reap/siem-reap/attractions/wat-damnak/,accepted,,481,8,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://opentravelguide.com/cambodia/siem-reap/siem-reap/history/wat-thmei-killing-fields-memorial/,accepted,,634,10,dedicated
+DEST085,Angkor Silk Farm,https://opentravelguide.com/cambodia/siem-reap/siem-reap/shopping/artisans-angkor-silk-farm-and-shop/,accepted,,565,10,dedicated
+DEST093,Kandal Village Boutique and Art District,https://opentravelguide.com/cambodia/siem-reap/siem-reap/shopping/kandal-village/,accepted,,521,10,dedicated
+DEST097,Siem Reap Riverfront and Colonial Quarter,https://pacificair.com/cambodia/siem-reap-and-angkor-wat/colonial-era-heritage/,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST057,Boeng Pearaing Bird Sanctuary,https://pearaing.org/menu.aspx?/=64&/about-us.html,accepted,,696,12,dedicated
+DEST090,Made in Cambodia Market,https://phanganist.com/siem-reap/made-in-cambodia-market,accepted,,411,4,dedicated
+DEST084,"Phare, The Cambodian Circus",https://pharecircus.org/,accepted,,559,23,dedicated
+DEST084,"Phare, The Cambodian Circus",https://pharecircus.org/calendar-productions/,accepted,,603,17,dedicated
+DEST084,"Phare, The Cambodian Circus",https://pharecircus.org/history-of-the-circus-in-cambodia/,accepted,,398,5,dedicated
+DEST084,"Phare, The Cambodian Circus",https://pharecircus.org/how-to-find-us/,accepted,,229,5,dedicated
+DEST050,Phnom Kulen National Park,https://phnom-kulen.org/,accepted,,1073,12,dedicated
+DEST051,Kulen Waterfall,https://phnom-kulen.org/,linked,identical to DEST050-D3 (one copy kept),0,29,dedicated
+DEST050,Phnom Kulen National Park,https://phnom-kulen.org/history/,accepted,,758,12,dedicated
+DEST050,Phnom Kulen National Park,https://phnomkulen.com/,accepted,,525,4,dedicated
+DEST050,Phnom Kulen National Park,https://phnomkulen.com/to-know-before-coming/,accepted,,832,5,dedicated
+DEST051,Kulen Waterfall,https://phnomkulen.com/to-know-before-coming/,linked,identical to DEST050-D6 (one copy kept),0,8,dedicated
+DEST078,Preah Ang Thom,https://phnomkulen.com/to-know-before-coming/,rejected,too little relevant text after cleaning,0,3,shared
+DEST052,Kbal Spean,https://phnomkulentours.com/guides/river-of-a-thousand-lingas,accepted,,2203,7,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://planandtour.com/blog/mgc-asian-traditional-textiles-museum-exploring-cambodias-textile-heritage-near-angkor,accepted,,325,4,dedicated
+DEST049,Phnom Dei,https://planandtour.com/blog/phnom-dei-hiking-cambodias-sacred-mountain-near-angkor,accepted,,365,4,dedicated
+DEST073,War Museum Cambodia,https://planandtour.com/blog/war-museum-cambodia-confronting-the-legacy-of-conflict-in-siem-reap,accepted,,358,5,dedicated
+DEST051,Kulen Waterfall,https://powertraveller.com/kulen-mountain-waterfall-and-historical-wonders/,accepted,,1232,42,dedicated
+DEST011,Pre Rup Temple,https://prerup.org/,accepted,,533,7,dedicated
+DEST087,Prolung Khmer Pottery and Weaving Centre,https://prolungkhmeraboutus.blogspot.com/,accepted,,351,3,dedicated
+DEST086,Artisans Angkor City Workshops,https://pubstreetsiemreap.com/en/attractions/artisans-angkor/,accepted,,453,15,dedicated
+DEST088,Old Market (Phsar Chas),https://pubstreetsiemreap.com/en/attractions/old-market-phsar-chas/,accepted,,487,19,dedicated
+DEST079,Wat Bo,https://pubstreetsiemreap.com/en/attractions/wat-bo-pagoda/,accepted,,431,11,dedicated
+DEST081,Wat Damnak,https://pubstreetsiemreap.com/en/attractions/wat-damnak/,accepted,,482,10,dedicated
+DEST080,Wat Preah Prom Rath,https://pubstreetsiemreap.com/en/attractions/wat-preah-prom-rath/,accepted,,477,12,dedicated
+DEST085,Angkor Silk Farm,https://seniworld.com/angkor-silk-farm/,accepted,,2311,42,dedicated
+DEST065,Kampong Phluk,https://seniworld.com/kompong-phluk/,accepted,,2301,37,dedicated
+DEST011,Pre Rup Temple,https://seniworld.com/pre-rup-temple/,accepted,,2161,81,dedicated
+DEST080,Wat Preah Prom Rath,https://seniworld.com/wat-preah-prom-rath/,accepted,,2145,74,dedicated
+DEST068,Me Chrey,https://siemreapguides.com/mechrey-floating-village-tour-mangrove-from-siem-reap/,accepted,,1950,14,dedicated
+DEST060,Angkor Green Gardens Park,https://siemreaphub.com/blog/angkor-green-gardens-review-expats-siem-reap,accepted,,705,12,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://siemreaplife.com/listing/angkor-eye/,accepted,,193,1,dedicated
+DEST060,Angkor Green Gardens Park,https://siemreaplife.com/listing/angkor-green-gardens-park-by-dara/,accepted,,186,6,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://siemreaplife.com/listing/angkor-wildlife-aquarium/,accepted,,186,2,dedicated
+DEST066,Chong Kneas,https://siemreaplife.com/listing/chong-kneas-ferry/,accepted,,61,1,dedicated
+DEST053,Kulen Elephant Forest,https://siemreaplife.com/listing/kulen-elephant-forest/,accepted,,170,4,dedicated
+DEST073,War Museum Cambodia,https://siemreaplife.com/listing/war-museum/,accepted,,155,2,dedicated
+DEST052,Kbal Spean,https://siemreaplife.com/temples/kbal-spean/,accepted,,680,9,dedicated
+DEST014,Thommanon,https://siemreaptourguide.com/thommanon-temple/,accepted,,117,3,dedicated
+DEST024,West Mebon,https://siemreaptourguide.com/west-mebon-temple/,accepted,,115,2,dedicated
+DEST022,Prasat Prei,https://ssmtour.com/cambodia/siem-reap/prasat-prei,accepted,,904,5,dedicated
+DEST008,Neak Pean,https://templemountains.org/73.html,accepted,,2709,22,dedicated
+DEST031,Chau Srei Vibol,https://templesaroundtheworld.org/temples/chau-srei-vibol-temple-cambodia-054153,accepted,,1031,2,dedicated
+DEST045,Spean Praptos Ancient Bridge,https://theancientatlas.com/sites/spean-praptos-kampong-kdei-bridge.html,accepted,,213,3,dedicated
+DEST044,West Baray,https://theancientatlas.com/sites/west-baray.html,accepted,,81,2,dedicated
+DEST001,Angkor Wat,https://theconversation.com/angkor-wat-archaeological-digs-yield-new-clues-to-its-civilizations-decline-116793,accepted,,1156,16,dedicated
+DEST099,Heritage Walk,https://theheritagewalk.com/,accepted,,348,8,dedicated
+DEST024,West Mebon,https://themapcambodia.com/en/journal/west-mebon-west-baray-visit,accepted,,627,8,dedicated
+DEST072,Cambodia Landmine Museum,https://themapcambodia.com/en/siem-reap/cambodia-landmine-museum,accepted,,103,8,dedicated
+DEST011,Pre Rup Temple,https://themapcambodia.com/en/siem-reap/pre-rup,accepted,,166,3,dedicated
+DEST028,Preah Ko Temple,https://themapcambodia.com/en/siem-reap/preah-ko,accepted,,60,2,dedicated
+DEST079,Wat Bo,https://themapcambodia.com/en/siem-reap/wat-bo,accepted,,101,3,dedicated
+DEST065,Kampong Phluk,https://thesiemreapguide.com/kompong-pluk-tour/,accepted,,2081,13,dedicated
+DEST059,Angkor Botanical Garden,https://thursd.com/articles/angkor-botanical-garden-cambodia,accepted,,1034,22,dedicated
+DEST043,South Gate of Angkor Thom,https://tourguideangkor.com/page/south-gate-of-angkor-thom,accepted,,228,1,dedicated
+DEST089,Angkor Night Market,https://travelauthenticasia.com/guides/cambodia/angkor-night-market-cambodia-travel-guide.aspx,accepted,,662,23,dedicated
+DEST043,South Gate of Angkor Thom,https://travelhappy.info/cambodia/angkor-thom-south-gate/,rejected,page never names destination (1 mentions),0,1,dedicated
+DEST008,Neak Pean,https://travelhappy.info/cambodia/neak-pean-temple-angkor/,accepted,,328,8,dedicated
+DEST039,Srah Srang,https://travelhappy.info/cambodia/srah-srang-angkor/,accepted,,264,7,dedicated
+DEST023,Ta Nei Temple,https://travelhappy.info/cambodia/ta-nei-temple-angkor/,accepted,,206,6,dedicated
+DEST070,Angkor National Museum,https://travelkh.com/2026/07/07/angkor-national-museum-siem-reap-guide-2026/,accepted,,770,14,dedicated
+DEST075,APOPO Visitor Center,https://traveltriangle.com/blog/apopo-visitor-center/,accepted,,1444,84,dedicated
+DEST091,Noon Night Market,https://trip101.com/article/night-markets-in-siem-reap,accepted,,862,6,dedicated
+DEST089,Angkor Night Market,https://visitcambodia.co/cambodia/events/angkor-night-market,accepted,,612,14,dedicated
+DEST027,Bakong Temple,https://visitcambodia.co/cambodia/landmarks/bakong,accepted,,115,2,dedicated
+DEST069,Bakong My Village,https://visitcambodia.co/cambodia/landmarks/bakong,linked,identical to DEST027-D4 (one copy kept),0,2,dedicated
+DEST028,Preah Ko Temple,https://visitcambodia.co/cambodia/landmarks/preah-ko,accepted,,89,2,dedicated
+DEST013,Ta Keo Temple,https://visitcambodia.co/cambodia/landmarks/ta-keo,accepted,,98,3,dedicated
+DEST003,Ta Prohm Temple,https://visitcambodia.co/cambodia/landmarks/ta-prohm,accepted,,122,2,dedicated
+DEST040,Terrace of the Elephants,https://visitcambodia.co/cambodia/travel-guides/temples-heritage/terrace-of-elephants,accepted,,832,4,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://visitcambodia.info/explore/?lang=en&page=5&province=Siem+Reap,rejected,too little relevant text after cleaning,0,1,shared
+DEST079,Wat Bo,https://visitcambodia.info/explore/?lang=en&page=5&province=Siem+Reap,rejected,too little relevant text after cleaning,0,2,shared
+DEST080,Wat Preah Prom Rath,https://visitcambodia.info/explore/?lang=en&page=5&province=Siem+Reap,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST081,Wat Damnak,https://visitcambodia.info/explore/?lang=en&page=5&province=Siem+Reap,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST082,Wat Svay Romeat,https://visitcambodia.info/explore/?lang=en&page=5&province=Siem+Reap,rejected,too little relevant text after cleaning,0,2,shared
+DEST089,Angkor Night Market,https://visitcambodia.info/explore/?lang=en&province=Siem+Reap,rejected,too little relevant text after cleaning,0,2,shared
+DEST095,Angkor Eye Ferris Wheel,https://visitcambodia.info/explore/?lang=en&province=Siem+Reap,rejected,too little relevant text after cleaning,0,1,shared
+DEST096,Angkor Zipline,https://visitcambodia.info/explore/?lang=en&province=Siem+Reap,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST055,Angkor Centre for Conservation of Biodiversity,https://visitcambodia.info/places/angkor-centre-for-conservation-of-biodiversity/,accepted,,109,4,dedicated
+DEST070,Angkor National Museum,https://visitcambodia.info/places/angkor-national-museum/,accepted,,186,8,dedicated
+DEST089,Angkor Night Market,https://visitcambodia.info/places/angkor-night-market/,accepted,,192,8,dedicated
+DEST085,Angkor Silk Farm,https://visitcambodia.info/places/angkor-silk-farm/,accepted,,208,5,dedicated
+DEST075,APOPO Visitor Center,https://visitcambodia.info/places/apopo-visitor-center/,accepted,,134,9,dedicated
+DEST086,Artisans Angkor City Workshops,https://visitcambodia.info/places/artisans-angkor-city-workshops/,accepted,,105,10,dedicated
+DEST021,Banteay Prei,https://visitcambodia.info/places/banteay-prei/,accepted,,60,5,dedicated
+DEST054,Banteay Srei Butterfly Centre,https://visitcambodia.info/places/banteay-srei-butterfly-centre/,accepted,,104,16,dedicated
+DEST092,Phsar Leu Thom Thmey,https://visitcambodia.info/places/phsar-leu-thom-thmey/,accepted,,73,8,dedicated
+DEST022,Prasat Prei,https://visitcambodia.info/places/prasat-prei/?lang=en,accepted,,84,4,dedicated
+DEST034,Prasat Tor,https://visitcambodia.info/places/prasat-tor/?lang=en,accepted,,139,4,dedicated
+DEST005,Preah Khan Temple,https://visitcambodia.info/places/preah-khan/,accepted,,82,8,dedicated
+DEST082,Wat Svay Romeat,https://visitcambodia.info/places/wat-svay-romeat/,accepted,,184,8,dedicated
+DEST002,Bayon Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST004,Baphuon Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST005,Preah Khan Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST006,Phnom Bakheng,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST007,Banteay Kdei,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST009,Ta Som Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST011,Pre Rup Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST012,Phimeanakas,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST013,Ta Keo Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST016,Prasat Kravan,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST017,Baksei Chamkrong,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST019,Tep Pranam,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST020,Prasat Suor Prat,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST021,Banteay Prei,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST022,Prasat Prei,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST023,Ta Nei Temple,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST034,Prasat Tor,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST037,Prasat Wat Athvea,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,5,shared
+DEST038,Angkor Thom,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,1,shared
+DEST039,Srah Srang,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST041,Terrace of the Leper King,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,1,shared
+DEST042,Victory Gate of Angkor Thom,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,2,shared
+DEST043,South Gate of Angkor Thom,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,1,shared
+DEST044,West Baray,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,1,shared
+DEST045,Spean Praptos Ancient Bridge,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST046,Srah Damrei Elephant Rock Sculptures,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,4,shared
+DEST047,Peung Tbal Rock Carvings,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST048,Peung Komnou Rock Reliefs,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST049,Phnom Dei,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST051,Kulen Waterfall,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST053,Kulen Elephant Forest,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST057,Boeng Pearaing Bird Sanctuary,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST058,Angkor Wildlife and Aquarium,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST059,Angkor Botanical Garden,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST060,Angkor Green Gardens Park,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST063,Anlong Thom Community-Based Eco-Tourism,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST064,Preah Dak Traditional Noodle Village,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,3,shared
+DEST066,Chong Kneas,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST069,Bakong My Village,https://visitcambodia.info/siemreap?lang=en,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST070,Angkor National Museum,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST072,Cambodia Landmine Museum,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST073,War Museum Cambodia,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST074,MGC Asian Traditional Textiles Museum,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,2,shared
+DEST075,APOPO Visitor Center,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST076,Wat Thmei Killing Fields Memorial,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,3,shared
+DEST078,Preah Ang Thom,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST079,Wat Bo,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST080,Wat Preah Prom Rath,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST081,Wat Damnak,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST082,Wat Svay Romeat,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,4,shared
+DEST084,"Phare, The Cambodian Circus",https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST086,Artisans Angkor City Workshops,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST088,Old Market (Phsar Chas),https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST089,Angkor Night Market,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST090,Made in Cambodia Market,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST091,Noon Night Market,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST092,Phsar Leu Thom Thmey,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST093,Kandal Village Boutique and Art District,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,3,shared
+DEST094,Road 60 Night Market,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,3,shared
+DEST095,Angkor Eye Ferris Wheel,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST096,Angkor Zipline,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST097,Siem Reap Riverfront and Colonial Quarter,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,2,shared
+DEST098,Royal Independence Gardens,https://visitcambodia.info/siemreap?lang=en,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST099,Heritage Walk,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,1,shared
+DEST100,Royal Residence of Siem Reap,https://visitcambodia.info/siemreap?lang=en,rejected,too little relevant text after cleaning,0,2,shared
+DEST056,Trav Kod Lake,https://visitsiemreap.com.kh/activities-and-lifestyle/,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST077,Tani Ceramics Museum,https://visitsiemreap.com.kh/activities-and-lifestyle/,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST054,Banteay Srei Butterfly Centre,https://visitsiemreap.com.kh/banteay-srei-district/,accepted,,1813,10,dedicated
+DEST050,Phnom Kulen National Park,https://visitsiemreap.com.kh/nature/,rejected,too little relevant text after cleaning,0,3,shared
+DEST054,Banteay Srei Butterfly Centre,https://visitsiemreap.com.kh/nature/,rejected,too little relevant text after cleaning,0,5,shared
+DEST055,Angkor Centre for Conservation of Biodiversity,https://visitsiemreap.com.kh/nature/,rejected,too little relevant text after cleaning,0,2,shared
+DEST061,Prey Kbal Teuk Community Forest,https://visitsiemreap.com.kh/nature/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST062,Chang Kran Roi,https://visitsiemreap.com.kh/nature/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST065,Kampong Phluk,https://visitsiemreap.com.kh/nature/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST067,Kampong Khleang,https://visitsiemreap.com.kh/nature/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST068,Me Chrey,https://visitsiemreap.com.kh/nature/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST052,Kbal Spean,https://visitsiemreap.com.kh/product/the-nature-of-siem-reap/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST064,Preah Dak Traditional Noodle Village,https://visitsiemreap.com.kh/product/the-nature-of-siem-reap/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST072,Cambodia Landmine Museum,https://visitsiemreap.com.kh/product/the-nature-of-siem-reap/,rejected,only list-style paragraphs mention destination,0,4,shared
+DEST087,Prolung Khmer Pottery and Weaving Centre,https://visitsiemreap.com.kh/product/the-splendor-of-manali/,accepted,,217,2,dedicated
+DEST068,Me Chrey,https://visitsiemreap.com.kh/puok-district/,accepted,,700,8,dedicated
+DEST085,Angkor Silk Farm,https://visitsiemreap.com.kh/puok-district/,linked,identical to DEST068-D3 (one copy kept),0,3,dedicated
+DEST026,Beng Mealea Temple,https://visitsiemreap.com.kh/svay-leu-district/,accepted,,264,7,shared
+DEST046,Srah Damrei Elephant Rock Sculptures,https://visitsiemreap.com.kh/svay-leu-district/,rejected,only list-style paragraphs mention destination,0,2,shared
+DEST078,Preah Ang Thom,https://visitsiemreap.com.kh/svay-leu-district/,rejected,too little relevant text after cleaning,0,5,shared
+DEST025,Banteay Srei Temple,https://visitsiemreap.com.kh/temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST026,Beng Mealea Temple,https://visitsiemreap.com.kh/temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST027,Bakong Temple,https://visitsiemreap.com.kh/temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST028,Preah Ko Temple,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST029,Lolei Temple,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST030,Banteay Samre,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST031,Chau Srei Vibol,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST032,Phnom Bok Temple,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST036,Banteay Ampil,https://visitsiemreap.com.kh/temples/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST050,Phnom Kulen National Park,https://visitsiemreap.com.kh/temples/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST043,South Gate of Angkor Thom,https://wanderatlasguides.com/posts/siem-reap-south-gate-angkor-thom/,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST079,Wat Bo,https://wanderatlasguides.com/posts/siem-reap-wat-bo/,accepted,,827,13,dedicated
+DEST050,Phnom Kulen National Park,https://whc.unesco.org/en/tentativelists/6460/,accepted,,3487,98,shared
+DEST042,Victory Gate of Angkor Thom,https://www.aboutasiatravel.com/cambodia/guide/angkor-temple/victory-gate/,accepted,,430,13,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.accbcambodia.org/,accepted,,252,6,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.accbcambodia.org/about-us/,accepted,,146,3,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.accbcambodia.org/about-us/our-history/,accepted,,983,27,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.accbcambodia.org/visit-us/basic-informations/,accepted,,195,5,dedicated
+DEST050,Phnom Kulen National Park,https://www.adfkulen.org/phnom-kulen/,accepted,,597,12,dedicated
+DEST063,Anlong Thom Community-Based Eco-Tourism,https://www.adfkulen.org/wp-content/uploads/2025/04/at_cbtc_brochure_eng-LQ.pdf,accepted,,409,3,dedicated
+DEST088,Old Market (Phsar Chas),https://www.afar.com/places/psar-chas-siem-reap,accepted,,537,9,dedicated
+DEST043,South Gate of Angkor Thom,https://www.agatetravel.com/angkor-thom-south-gate-cambodia.html,rejected,page never names destination (1 mentions),0,1,dedicated
+DEST098,Royal Independence Gardens,https://www.aidventuro.com/attractions/siem-reap/royal-independence-gardens,accepted,,159,4,dedicated
+DEST035,Krol Ko Temple,https://www.ancient-origins.net/ancient-sites/krol-ko,accepted,,274,3,dedicated
+DEST020,Prasat Suor Prat,https://www.ancient-origins.net/ancient-sites/prasat-suor-prat,accepted,,216,4,dedicated
+DEST027,Bakong Temple,https://www.ancienttravel.org/destinations/bakong/,accepted,,2356,57,dedicated
+DEST069,Bakong My Village,https://www.ancienttravel.org/destinations/bakong/,linked,identical to DEST027-D5 (one copy kept),0,56,dedicated
+DEST017,Baksei Chamkrong,https://www.ancienttravel.org/destinations/baksei-chamkrong/,accepted,,2298,41,dedicated
+DEST007,Banteay Kdei,https://www.ancienttravel.org/destinations/banteay-kdei/,accepted,,2258,45,dedicated
+DEST030,Banteay Samre,https://www.ancienttravel.org/destinations/banteay-samre/,accepted,,2208,39,dedicated
+DEST004,Baphuon Temple,https://www.ancienttravel.org/destinations/baphuon/,accepted,,2262,38,dedicated
+DEST010,East Mebon,https://www.ancienttravel.org/destinations/east-mebon/,accepted,,2175,42,dedicated
+DEST029,Lolei Temple,https://www.ancienttravel.org/destinations/lolei/,accepted,,2433,51,dedicated
+DEST008,Neak Pean,https://www.ancienttravel.org/destinations/neak-pean/,accepted,,2268,47,dedicated
+DEST032,Phnom Bok Temple,https://www.ancienttravel.org/destinations/phnom-bok/,accepted,,2578,45,dedicated
+DEST033,Phnom Krom Temple,https://www.ancienttravel.org/destinations/phnom-krom/,accepted,,2326,42,dedicated
+DEST020,Prasat Suor Prat,https://www.ancienttravel.org/destinations/prasat-suor-prat/,accepted,,2474,66,dedicated
+DEST011,Pre Rup Temple,https://www.ancienttravel.org/destinations/pre-rup/,accepted,,2188,42,dedicated
+DEST028,Preah Ko Temple,https://www.ancienttravel.org/destinations/preah-ko/,accepted,,2198,44,dedicated
+DEST013,Ta Keo Temple,https://www.ancienttravel.org/destinations/ta-keo/,accepted,,2037,40,dedicated
+DEST009,Ta Som Temple,https://www.ancienttravel.org/destinations/ta-som/,accepted,,2090,46,dedicated
+DEST041,Terrace of the Leper King,https://www.ancienttravel.org/destinations/terrace-of-the-leper-king/,accepted,,2420,18,dedicated
+DEST014,Thommanon,https://www.ancienttravel.org/destinations/thommanon/,accepted,,1940,38,dedicated
+DEST031,Chau Srei Vibol,https://www.angkor-temples-in-cambodia.com/chau-say-vibol.html,accepted,,504,10,dedicated
+DEST035,Krol Ko Temple,https://www.angkor-temples-in-cambodia.com/krol-ko.html,accepted,,562,8,dedicated
+DEST022,Prasat Prei,https://www.angkor-temples-in-cambodia.com/prasat-prei.html,accepted,,245,4,dedicated
+DEST034,Prasat Tor,https://www.angkor-temples-in-cambodia.com/prasat-tor.html,accepted,,297,6,dedicated
+DEST019,Tep Pranam,https://www.angkor-temples-in-cambodia.com/tep-pranam.html,accepted,,313,5,dedicated
+DEST042,Victory Gate of Angkor Thom,https://www.angkor-temples-in-cambodia.com/victory-gate.html,accepted,,595,25,dedicated
+DEST037,Prasat Wat Athvea,https://www.angkor-temples-in-cambodia.com/wat-athvea.html,accepted,,479,24,dedicated
+DEST054,Banteay Srei Butterfly Centre,https://www.angkorbutterfly.com/,accepted,,350,12,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://www.angkorconnect.net/list.php?category=1&city_id=3,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST005,Preah Khan Temple,https://www.angkorenterprise.gov.kh/en/explore/685a0cec9b66c0d6db9be37a,accepted,,270,5,dedicated
+DEST025,Banteay Srei Temple,https://www.angkorenterprise.gov.kh/en/explore/685a0d609b66c0d6db9be3e9,accepted,,291,5,dedicated
+DEST004,Baphuon Temple,https://www.angkorenterprise.gov.kh/en/explore/685a0dd49b66c0d6db9be44e,accepted,,373,5,dedicated
+DEST006,Phnom Bakheng,https://www.angkorenterprise.gov.kh/en/explore/685a0e5b9b66c0d6db9be4c7,accepted,,253,11,dedicated
+DEST002,Bayon Temple,https://www.angkorenterprise.gov.kh/en/explore/685a0ec29b66c0d6db9be544,accepted,,168,4,dedicated
+DEST036,Banteay Ampil,https://www.angkorlens.com/temple-banteay-ampil-temple.html,accepted,,428,7,dedicated
+DEST046,Srah Damrei Elephant Rock Sculptures,https://www.angkorlens.com/temple-srah-damrei-temple-site.html,accepted,,402,6,dedicated
+DEST058,Angkor Wildlife and Aquarium,https://www.angkorphotographytours.com/blog/angkor-wildlife-aquarium/,accepted,,1248,12,dedicated
+DEST070,Angkor National Museum,https://www.angkortourism.org/angkor-national-museum/,accepted,,602,36,shared
+DEST004,Baphuon Temple,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,too little relevant text after cleaning,0,2,shared
+DEST012,Phimeanakas,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST014,Thommanon,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST018,Preah Palilay,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST019,Tep Pranam,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST020,Prasat Suor Prat,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST022,Prasat Prei,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST024,West Mebon,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,accepted,,117,3,shared
+DEST025,Banteay Srei Temple,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,accepted,,447,13,shared
+DEST027,Bakong Temple,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST028,Preah Ko Temple,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST029,Lolei Temple,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,only list-style paragraphs mention destination,0,1,shared
+DEST030,Banteay Samre,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,too little relevant text after cleaning,0,3,shared
+DEST038,Angkor Thom,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,accepted,,51,12,shared
+DEST040,Terrace of the Elephants,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST041,Terrace of the Leper King,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST042,Victory Gate of Angkor Thom,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST043,South Gate of Angkor Thom,https://www.angkortourism.org/angkor-pass-tickets-prices-hours/,rejected,too little relevant text after cleaning,0,2,shared
+DEST091,Noon Night Market,https://www.angkortourism.org/siem-reap-markets/,accepted,,104,4,shared
+DEST094,Road 60 Night Market,https://www.angkortourism.org/siem-reap-markets/,accepted,,514,8,shared
+DEST093,Kandal Village Boutique and Art District,https://www.angkortourism.org/siem-reap-neighbourhoods/,accepted,,640,40,shared
+DEST094,Road 60 Night Market,https://www.angkortourism.org/siem-reap-neighbourhoods/,accepted,,359,9,shared
+DEST094,Road 60 Night Market,https://www.angkortourism.org/street-food-siem-reap/,accepted,,1386,30,shared
+DEST065,Kampong Phluk,https://www.angkortourism.org/tonle-sap-floating-villages/,accepted,,2163,41,shared
+DEST066,Chong Kneas,https://www.angkortourism.org/tonle-sap-floating-villages/,accepted,,1405,28,shared
+DEST067,Kampong Khleang,https://www.angkortourism.org/tonle-sap-floating-villages/,accepted,,1361,28,shared
+DEST068,Me Chrey,https://www.angkortourism.org/tonle-sap-floating-villages/,accepted,,208,6,shared
+DEST025,Banteay Srei Temple,https://www.asiakingtravel.com/attraction/banteay-srei,accepted,,1026,21,dedicated
+DEST039,Srah Srang,https://www.asiakingtravel.com/attraction/srah-srang,accepted,,845,19,dedicated
+DEST029,Lolei Temple,https://www.asiaphotos.org/CAMBODIA/PHOTOS/ANGKOR%20WAT/indexb.html,accepted,,140,5,shared
+DEST040,Terrace of the Elephants,https://www.asiaphotos.org/CAMBODIA/PHOTOS/ANGKOR%20WAT/indexb.html,accepted,,54,2,shared
+DEST041,Terrace of the Leper King,https://www.asiaphotos.org/CAMBODIA/PHOTOS/ANGKOR%20WAT/indexb.html,accepted,,107,2,shared
+DEST072,Cambodia Landmine Museum,https://www.atlasobscura.com/places/cambodian-landmine-museum,accepted,,417,6,dedicated
+DEST084,"Phare, The Cambodian Circus",https://www.atlasobscura.com/places/phare-the-cambodian-circus,accepted,,533,13,dedicated
+DEST012,Phimeanakas,https://www.atlasobscura.com/places/phimeanakas,accepted,,201,3,dedicated
+DEST024,West Mebon,https://www.babelsiemreap.com/blog/the-mystery-of-west-mebon,accepted,,1123,8,dedicated
+DEST069,Bakong My Village,https://www.bakongvillage.com/,accepted,,84,3,dedicated
+DEST069,Bakong My Village,https://www.bakongvillage.com/location/,accepted,,67,5,dedicated
+DEST078,Preah Ang Thom,https://www.bayardvacations.com/activities/cambodia/preah-ang-thom-pagoda,accepted,,99,3,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.bestpricetravel.com/travel-guide/preah-ang-chek-preah-ang-chorm-shrine.html,accepted,,428,26,dedicated
+DEST062,Chang Kran Roi,https://www.birdguideasso.org/tour/changkran-roy-chongkran-roy/,accepted,,167,3,dedicated
+DEST094,Road 60 Night Market,https://www.bordersofadventure.com/60-road-siem-reap-cambodia/,accepted,,689,6,dedicated
+DEST064,Preah Dak Traditional Noodle Village,https://www.bungalow1955.com/en/blog/the-quiet-craft-of-khmer-noodle-making-a-morning-in-preah-dak/,accepted,,562,7,dedicated
+DEST094,Road 60 Night Market,https://www.cambodgemag.com/en/post/siem-reap-photography-route-60-the-other-night-market,accepted,,870,5,dedicated
+DEST066,Chong Kneas,https://www.cambodiaembassyuk.org/things-to-do-in-siem-reap/,accepted,,74,1,shared
+DEST072,Cambodia Landmine Museum,https://www.cambodialandminemuseum.org/ticket/,accepted,,295,5,dedicated
+DEST031,Chau Srei Vibol,https://www.cambodianess.com/index.php/article/chau-srei-vibol-temple-an-ancient-khmer-vestige-of-secrets,accepted,,1374,12,dedicated
+DEST023,Ta Nei Temple,https://www.cambodianess.com/index.php/article/ta-nei-temple-angkors-serenity-within-easy-reach,accepted,,1094,18,dedicated
+DEST027,Bakong Temple,https://www.cambodiatemple.com/temples/bakong,accepted,,253,10,dedicated
+DEST021,Banteay Prei,https://www.cambodiatemple.com/temples/bantaey-prei,accepted,,489,3,dedicated
+DEST036,Banteay Ampil,https://www.cambodiatemple.com/temples/banteay-ampil,accepted,,397,15,dedicated
+DEST021,Banteay Prei,https://www.cambodiatemple.com/temples/banteay-prei,accepted,,359,13,dedicated
+DEST030,Banteay Samre,https://www.cambodiatemple.com/temples/banteay-samre,accepted,,228,9,dedicated
+DEST025,Banteay Srei Temple,https://www.cambodiatemple.com/temples/banteay-srei,accepted,,263,9,dedicated
+DEST031,Chau Srei Vibol,https://www.cambodiatemple.com/temples/chau-srei-vibol,accepted,,421,13,dedicated
+DEST052,Kbal Spean,https://www.cambodiatemple.com/temples/kbal-spean,accepted,,264,10,dedicated
+DEST016,Prasat Kravan,https://www.cambodiatemple.com/temples/kravan,accepted,,499,16,dedicated
+DEST035,Krol Ko Temple,https://www.cambodiatemple.com/temples/krol-ko,accepted,,392,12,dedicated
+DEST029,Lolei Temple,https://www.cambodiatemple.com/temples/lolei,accepted,,392,16,dedicated
+DEST048,Peung Komnou Rock Reliefs,https://www.cambodiatemple.com/temples/peung-komnou,accepted,,511,12,dedicated
+DEST012,Phimeanakas,https://www.cambodiatemple.com/temples/phimeanakas,accepted,,242,9,dedicated
+DEST006,Phnom Bakheng,https://www.cambodiatemple.com/temples/phnom-bakheng,accepted,,270,18,dedicated
+DEST032,Phnom Bok Temple,https://www.cambodiatemple.com/temples/phnom-bok,accepted,,248,9,dedicated
+DEST016,Prasat Kravan,https://www.cambodiatemple.com/temples/prasat-kravan,accepted,,243,18,dedicated
+DEST022,Prasat Prei,https://www.cambodiatemple.com/temples/prasat-prei,accepted,,487,13,dedicated
+DEST020,Prasat Suor Prat,https://www.cambodiatemple.com/temples/prasat-suor-prat,accepted,,387,26,dedicated
+DEST011,Pre Rup Temple,https://www.cambodiatemple.com/temples/pre-rup,accepted,,249,9,dedicated
+DEST028,Preah Ko Temple,https://www.cambodiatemple.com/temples/preah-koh,accepted,,578,14,dedicated
+DEST078,Preah Ang Thom,https://www.cambodiatemple.com/temples/preah-ong-thom-pagoda,accepted,,590,18,dedicated
+DEST018,Preah Palilay,https://www.cambodiatemple.com/temples/preah-palilay,accepted,,345,13,dedicated
+DEST043,South Gate of Angkor Thom,https://www.cambodiatemple.com/temples/south-gate,accepted,,622,6,dedicated
+DEST039,Srah Srang,https://www.cambodiatemple.com/temples/srah-srang,accepted,,239,11,dedicated
+DEST013,Ta Keo Temple,https://www.cambodiatemple.com/temples/ta-keo,accepted,,241,9,dedicated
+DEST009,Ta Som Temple,https://www.cambodiatemple.com/temples/ta-som,accepted,,225,9,dedicated
+DEST040,Terrace of the Elephants,https://www.cambodiatemple.com/temples/terrace-of-the-elephants,accepted,,268,11,dedicated
+DEST014,Thommanon,https://www.cambodiatemple.com/temples/thommanon,accepted,,502,12,dedicated
+DEST034,Prasat Tor,https://www.cambodiatemple.com/temples/tor,rejected,page never names destination (1 mentions),0,1,dedicated
+DEST037,Prasat Wat Athvea,https://www.cambodiatemple.com/temples/wat-athvear,accepted,,581,14,dedicated
+DEST079,Wat Bo,https://www.cambodiatemple.com/temples/wat-bo,accepted,,221,9,dedicated
+DEST081,Wat Damnak,https://www.cambodiatemple.com/temples/wat-damnak,accepted,,539,13,dedicated
+DEST080,Wat Preah Prom Rath,https://www.cambodiatemple.com/temples/wat-preah-prom-rath,accepted,,252,20,dedicated
+DEST080,Wat Preah Prom Rath,https://www.cambodiatemple.com/temples/wat-prom-rath,accepted,,569,14,dedicated
+DEST082,Wat Svay Romeat,https://www.cambodiatemple.com/temples/wat-svay-romiet,accepted,,497,26,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://www.cambodiatemple.com/temples/wat-thmei,accepted,,217,9,dedicated
+DEST024,West Mebon,https://www.cambodiatemple.com/temples/west-mebon,accepted,,294,10,dedicated
+DEST044,West Baray,https://www.camtravel.xyz/west-baray-siem-reap/,accepted,,776,6,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.dookinternational.com/poi/angkor-center-for-conservation-of-biodiversity-accb/90621,accepted,,80,4,dedicated
+DEST010,East Mebon,https://www.expatlifecambodia.com/east-mebon-temple/,accepted,,1036,24,dedicated
+DEST090,Made in Cambodia Market,https://www.expatlifecambodia.com/made-in-cambodia-market/,accepted,,982,19,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://www.expatlifecambodia.com/mgc-asian-traditional-textiles-museum/,accepted,,909,10,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://www.gocambotravel.com/siem-reap-attraction/angkor-eye-siem-reap-attraction/,accepted,,282,5,dedicated
+DEST072,Cambodia Landmine Museum,https://www.gocambotravel.com/siem-reap-attraction/cambodia-landmine-museum/,accepted,,315,12,dedicated
+DEST045,Spean Praptos Ancient Bridge,https://www.gocambotravel.com/siem-reap-attraction/kampong-kdei-bridge-siem-reap/,accepted,,436,18,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://www.gocambotravel.com/siem-reap-attraction/wat-thmey-the-killing-field-siem-reap-attraction/,accepted,,430,9,dedicated
+DEST089,Angkor Night Market,https://www.gpsmycity.com/attractions/angkor-night-market-3650.html,accepted,,284,12,dedicated
+DEST090,Made in Cambodia Market,https://www.gpsmycity.com/attractions/made-in-cambodia-market-26717.html,accepted,,277,14,dedicated
+DEST088,Old Market (Phsar Chas),https://www.gpsmycity.com/attractions/phsar-chas-(old-market)-26718.html,accepted,,282,10,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.gpsmycity.com/attractions/preah-ang-chek-preah-ang-chorm-shrine-3973.html,accepted,,304,25,dedicated
+DEST097,Siem Reap Riverfront and Colonial Quarter,https://www.gpsmycity.com/attractions/sivatha-boulevard-and-the-old-french-quarter-26720.html,rejected,page never names destination (0 mentions),0,0,dedicated
+DEST042,Victory Gate of Angkor Thom,https://www.gpsmycity.com/attractions/victory-gate-3952.html,accepted,,296,15,dedicated
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.guidingcambodia.com/beong-pearaing-bird-sanctuary-tour/,accepted,,390,19,dedicated
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.guidingcambodia.com/beong-peariang-bird-sanctuary-in-siem-reap/,accepted,,647,13,dedicated
+DEST067,Kampong Khleang,https://www.guidingcambodia.com/kompong-khleang-floating-village/,accepted,,502,7,dedicated
+DEST066,Chong Kneas,https://www.guidingcambodia.com/tonle-sap-chong-kneas-floating-village/,accepted,,324,3,dedicated
+DEST086,Artisans Angkor City Workshops,https://www.hey-its-cambodia.com/blog/artisans-angkor-guide,accepted,,86,3,dedicated
+DEST002,Bayon Temple,https://www.hey-its-cambodia.com/blog/bayon-temple-guide,accepted,,184,10,dedicated
+DEST066,Chong Kneas,https://www.hey-its-cambodia.com/blog/chong-kneas-guide,accepted,,85,4,dedicated
+DEST067,Kampong Khleang,https://www.hey-its-cambodia.com/blog/kampong-khleang-guide,accepted,,97,2,dedicated
+DEST065,Kampong Phluk,https://www.hey-its-cambodia.com/blog/kampong-phluk-guide,accepted,,94,3,dedicated
+DEST090,Made in Cambodia Market,https://www.hey-its-cambodia.com/blog/made-in-cambodia-market-guide,accepted,,90,6,dedicated
+DEST041,Terrace of the Leper King,https://www.hey-its-cambodia.com/kh/blog/terrace-of-the-leper-king-guide,accepted,,95,3,dedicated
+DEST001,Angkor Wat,https://www.history.com/topics/landmarks/angkor-wat,accepted,,1059,19,dedicated
+DEST091,Noon Night Market,https://www.holidify.com/places/siem-reap/noon-night-market-sightseeing-1261271.html,accepted,,89,4,dedicated
+DEST095,Angkor Eye Ferris Wheel,https://www.kabasconceptstore.com/en/blog/angkor-eye-see-siem-reap-from-a-giant-ferris-wheel,accepted,,374,7,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.kabasconceptstore.com/en/blog/preah-ang-chek-preah-ang-chorm-a-sacred-place-in-the-heart-of-siem-reap,accepted,,985,32,dedicated
+DEST064,Preah Dak Traditional Noodle Village,https://www.kabasconceptstore.com/en/blog/preah-dak-village-a-taste-of-traditional-life-in-siem-reap,accepted,,318,13,dedicated
+DEST073,War Museum Cambodia,https://www.kupi.com/en/explore/cambodia/siem-reap/war-museum-cambodia,accepted,,784,10,dedicated
+DEST079,Wat Bo,https://www.kupi.com/en/explore/cambodia/siem-reap/wat-bo,accepted,,157,2,dedicated
+DEST001,Angkor Wat,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,accepted,,99,3,shared
+DEST002,Bayon Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST003,Ta Prohm Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST005,Preah Khan Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST006,Phnom Bakheng,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST007,Banteay Kdei,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST008,Neak Pean,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST009,Ta Som Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST011,Pre Rup Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST025,Banteay Srei Temple,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST080,Wat Preah Prom Rath,https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST088,Old Market (Phsar Chas),https://www.lakadpilipinas.com/2015/03/siem-reap-travel-guide-itinerary-updated.html,accepted,,249,10,shared
+DEST092,Phsar Leu Thom Thmey,https://www.lambsearsandhoney.com/psar-leu-market-siem-reap/,accepted,,341,6,dedicated
+DEST074,MGC Asian Traditional Textiles Museum,https://www.lonelyplanet.com/points-of-interest/mgc-asian-traditional-textiles-museum/1582178,accepted,,74,4,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.lonelyplanet.com/points-of-interest/preah-ang-chek-preah-ang-chorm/1582401,accepted,,106,3,dedicated
+DEST041,Terrace of the Leper King,https://www.lonelyplanet.com/points-of-interest/terrace-of-the-leper-king/500626,accepted,,304,6,dedicated
+DEST066,Chong Kneas,https://www.mekongangkorpalaces.com/attractions/chong-kneas-floating-village.html,accepted,,79,3,dedicated
+DEST001,Angkor Wat,https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths,accepted,,1410,12,dedicated
+DEST032,Phnom Bok Temple,https://www.nomads-travel-guide.com/places/phnom-bok/,accepted,,1230,32,dedicated
+DEST042,Victory Gate of Angkor Thom,https://www.nomads-travel-guide.com/places/victory-gate-of-angkor-thom/,accepted,,1146,44,dedicated
+DEST060,Angkor Green Gardens Park,https://www.ocic.com.kh/projects/angkor-green-garden-by-dara,accepted,,114,2,dedicated
+DEST045,Spean Praptos Ancient Bridge,https://www.orientalarchitecture.com/sid/1192/cambodia/siem-reap-province/spean-praptos-bridge,accepted,,502,3,dedicated
+DEST033,Phnom Krom Temple,https://www.orientalarchitecture.com/sid/903/cambodia/siem-reap-province/phnom-krom-temple,linked,identical to DEST045-D5 (one copy kept),0,6,dedicated
+DEST057,Boeng Pearaing Bird Sanctuary,https://www.pearaing.org/,accepted,,231,6,dedicated
+DEST013,Ta Keo Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST016,Prasat Kravan,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST019,Tep Pranam,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST020,Prasat Suor Prat,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST022,Prasat Prei,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST023,Ta Nei Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST027,Bakong Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST028,Preah Ko Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST030,Banteay Samre,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,too little relevant text after cleaning,0,1,shared
+DEST031,Chau Srei Vibol,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST032,Phnom Bok Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST033,Phnom Krom Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,accepted,,85,2,shared
+DEST035,Krol Ko Temple,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST038,Angkor Thom,https://www.penang-traveltips.com/cambodia/angkor.htm,accepted,,77,1,shared
+DEST039,Srah Srang,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,shared listing page; no paragraph mentions destination,0,0,shared
+DEST044,West Baray,https://www.penang-traveltips.com/cambodia/angkor.htm,rejected,too little relevant text after cleaning,0,1,shared
+DEST026,Beng Mealea Temple,https://www.penang-traveltips.com/cambodia/angkor/beng-mealea.htm,accepted,,335,20,dedicated
+DEST056,Trav Kod Lake,https://www.phnompenhpost.com/siem-reap-insider/new-eco-tourism-resort-gearing-help-village-economy,accepted,,544,4,dedicated
+DEST017,Baksei Chamkrong,https://www.pilgrimmap.com/site/baksei-chamkrong,accepted,,499,7,dedicated
+DEST016,Prasat Kravan,https://www.pilgrimmap.com/site/prasat-kravan,accepted,,501,15,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.pubstreetsiemreap.com/en/attractions/preah-ang-chek-ang-chom-shrine/,accepted,,476,12,dedicated
+DEST098,Royal Independence Gardens,https://www.pubstreetsiemreap.com/en/attractions/royal-independence-gardens/,accepted,,482,8,dedicated
+DEST096,Angkor Zipline,https://www.realjourneytravels.com/places/angkor-zipline/,accepted,,1092,4,dedicated
+DEST004,Baphuon Temple,https://www.realjourneytravels.com/places/baphuon-temple/,accepted,,1074,11,dedicated
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://www.realjourneytravels.com/places/preah-norodom-sihanouk-angkor-museum/,accepted,,1027,10,dedicated
+DEST062,Chang Kran Roi,https://www.samveasna.com/tour/changkran-roy-birding-tour-3-days-2-nights,accepted,,147,6,dedicated
+DEST017,Baksei Chamkrong,https://www.siem-reap.de/en/baksei-chamkrong-en/,accepted,,452,4,dedicated
+DEST021,Banteay Prei,https://www.siem-reap.de/en/banteay-prei-en/,accepted,,424,6,dedicated
+DEST030,Banteay Samre,https://www.siem-reap.de/en/banteay-samre-en/,accepted,,464,4,dedicated
+DEST015,Chau Say Tevoda,https://www.siem-reap.de/en/chau-say-tevoda-en/,accepted,,429,7,dedicated
+DEST031,Chau Srei Vibol,https://www.siem-reap.de/en/chaw-srei-vibol-en/,accepted,,430,6,dedicated
+DEST016,Prasat Kravan,https://www.siem-reap.de/en/kravan-temple-en/,accepted,,398,10,dedicated
+DEST008,Neak Pean,https://www.siem-reap.de/en/neak-pean-en/,accepted,,453,10,dedicated
+DEST032,Phnom Bok Temple,https://www.siem-reap.de/en/phnom-bok-en/,accepted,,424,6,dedicated
+DEST005,Preah Khan Temple,https://www.siem-reap.de/en/preah-khan-en/,accepted,,425,10,dedicated
+DEST018,Preah Palilay,https://www.siem-reap.de/en/preah-palilay-the-hidden-temple/,accepted,,216,2,dedicated
+DEST039,Srah Srang,https://www.siem-reap.de/en/srah-srang-en/,accepted,,396,8,dedicated
+DEST082,Wat Svay Romeat,https://www.siem-reap.de/en/svay-romiet-pagoda-en/,accepted,,62,2,dedicated
+DEST040,Terrace of the Elephants,https://www.siem-reap.de/en/terrace-of-the-elephants-en/,accepted,,444,4,dedicated
+DEST056,Trav Kod Lake,https://www.siem-reap.de/en/troav-kot-lake-en/,accepted,,102,3,dedicated
+DEST079,Wat Bo,https://www.siem-reap.de/en/wat-bo-en/,accepted,,445,10,dedicated
+DEST081,Wat Damnak,https://www.siem-reap.de/en/wat-damnak-en/,accepted,,449,10,dedicated
+DEST080,Wat Preah Prom Rath,https://www.siem-reap.de/en/wat-preah-prom-rath-en/,accepted,,452,16,dedicated
+DEST051,Kulen Waterfall,https://www.siemreap.net/attractions/sightseeing-nature/phnom-kulen/,accepted,,1588,37,dedicated
+DEST007,Banteay Kdei,https://www.siemreap.net/guides/angkor/banteay-kdei/,accepted,,732,12,dedicated
+DEST004,Baphuon Temple,https://www.siemreap.net/guides/angkor/baphuon/,accepted,,797,14,dedicated
+DEST052,Kbal Spean,https://www.siemreap.net/guides/angkor/kbal-spean/,accepted,,663,12,dedicated
+DEST033,Phnom Krom Temple,https://www.siemreap.net/guides/angkor/phnom-krom/,accepted,,566,12,dedicated
+DEST011,Pre Rup Temple,https://www.siemreap.net/guides/angkor/pre-rup/,accepted,,454,3,dedicated
+DEST039,Srah Srang,https://www.siemreap.net/guides/angkor/srah-srang/,accepted,,342,5,dedicated
+DEST044,West Baray,https://www.siemreap.net/guides/angkor/west-baray/,accepted,,427,7,dedicated
+DEST096,Angkor Zipline,https://www.siemreapbest.com/attractions/angkor-zipline,accepted,,102,2,dedicated
+DEST051,Kulen Waterfall,https://www.siemreapbest.com/guides/blog/phnom-kulen-waterfall-guide,accepted,,535,12,dedicated
+DEST007,Banteay Kdei,https://www.siemreapbest.com/temples/banteay-kdei,accepted,,109,6,dedicated
+DEST030,Banteay Samre,https://www.siemreapbest.com/temples/banteay-samre,accepted,,113,6,dedicated
+DEST043,South Gate of Angkor Thom,https://www.siemreapbest.com/temples/blog/angkor-temples-map,rejected,only list-style paragraphs mention destination,0,3,shared
+DEST010,East Mebon,https://www.siemreapbest.com/temples/east-mebon,accepted,,116,6,dedicated
+DEST008,Neak Pean,https://www.siemreapbest.com/temples/neak-pean,accepted,,123,6,dedicated
+DEST006,Phnom Bakheng,https://www.siemreapbest.com/temples/phnom-bakheng,accepted,,126,12,dedicated
+DEST011,Pre Rup Temple,https://www.siemreapbest.com/temples/pre-rup,accepted,,102,6,dedicated
+DEST039,Srah Srang,https://www.siemreapbest.com/temples/srah-srang,accepted,,124,6,dedicated
+DEST013,Ta Keo Temple,https://www.siemreapbest.com/temples/ta-keo,accepted,,125,6,dedicated
+DEST009,Ta Som Temple,https://www.siemreapbest.com/temples/ta-som,accepted,,110,6,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.speciesonthebrink.org/partners/accb,accepted,,229,5,dedicated
+DEST088,Old Market (Phsar Chas),https://www.srartcenter.com/en/nearby/old-market/,accepted,,503,13,dedicated
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,https://www.srartcenter.com/en/nearby/preah-ang-chek-chorm-shrine/,accepted,,378,7,dedicated
+DEST098,Royal Independence Gardens,https://www.srartcenter.com/en/nearby/royal-independence-gardens/,accepted,,407,8,dedicated
+DEST059,Angkor Botanical Garden,https://www.strollingcambodia.asia/siem-reap/botanical-garden,accepted,,385,6,dedicated
+DEST096,Angkor Zipline,https://www.techoairport.com.kh/explore-cambodia/angkor-zipline,accepted,,118,4,dedicated
+DEST023,Ta Nei Temple,https://www.theangkorguide.com/text/part-two/small-circuit/tanei.htm,accepted,,864,3,dedicated
+DEST023,Ta Nei Temple,https://www.tobunken.go.jp/info/panel/200704/index_e.html,accepted,,476,9,dedicated
+DEST071,Preah Norodom Sihanouk-Angkor Museum,https://www.tourismcambodia.com/activities/arts-and-crafts-center/preah-norodom-sihanouk-angkor-museum.htm,accepted,,444,8,dedicated
+DEST072,Cambodia Landmine Museum,https://www.tourismcambodia.com/travelguides/provinces/siem-reap/what-to-see/432_cambodia-landmine-museum.htm,accepted,,510,9,dedicated
+DEST086,Artisans Angkor City Workshops,https://www.traveldojo.com/artisans-angkor/,accepted,,678,6,dedicated
+DEST060,Angkor Green Gardens Park,https://www.traveldojo.com/cambodian-cultural-village/,accepted,,643,22,dedicated
+DEST031,Chau Srei Vibol,https://www.traveldojo.com/chau-srei-vibol/,accepted,,631,8,dedicated
+DEST068,Me Chrey,https://www.traveldojo.com/mechrey/,accepted,,837,10,dedicated
+DEST018,Preah Palilay,https://www.traveldojo.com/preah-palilay/,accepted,,870,13,dedicated
+DEST081,Wat Damnak,https://www.traveldojo.com/wat-damnak/,accepted,,845,10,dedicated
+DEST044,West Baray,https://www.traveldojo.com/west-baray/,accepted,,1083,13,dedicated
+DEST031,Chau Srei Vibol,https://www.travelfish.org/sight_profile/cambodia/western_cambodia/siem_reap/angkor/981,accepted,,292,5,dedicated
+DEST076,Wat Thmei Killing Fields Memorial,https://www.travelfish.org/sight_profile/cambodia/western_cambodia/siem_reap/siem_reap/1918,accepted,,352,7,dedicated
+DEST084,"Phare, The Cambodian Circus",https://www.travelfish.org/sight_profile/cambodia/western_cambodia/siem_reap/siem_reap/2210,accepted,,474,10,dedicated
+DEST048,Peung Komnou Rock Reliefs,https://www.traveltoasiaandback.com/blog/peung-kom-nuo-caves-of-komnou,accepted,,914,4,dedicated
+DEST080,Wat Preah Prom Rath,https://www.travliai.com/itineraries/places/wat-preah-prom-rath,accepted,,73,12,dedicated
+DEST067,Kampong Khleang,https://www.triplekangkor.com/kompong-khleang-floating-village-2/,accepted,,1737,58,shared
+DEST064,Preah Dak Traditional Noodle Village,https://www.visit-angkor.org/blog/preah-dak-village-in-the-east-of-angkor/,accepted,,199,8,dedicated
+DEST088,Old Market (Phsar Chas),https://www.visit-angkor.org/siem-reap/,accepted,,113,2,shared
+DEST090,Made in Cambodia Market,https://www.visit-angkor.org/siem-reap/,accepted,,219,8,shared
+DEST092,Phsar Leu Thom Thmey,https://www.visit-angkor.org/siem-reap/,accepted,,52,1,shared
+DEST031,Chau Srei Vibol,https://www.visittocambodia.com/2025/10/chau-srei-vibol-guide-to-angkors-great.html,accepted,,1895,28,dedicated
+DEST035,Krol Ko Temple,https://www.visittocambodia.com/2025/10/krol-ko-temple-angkors-tranquil-cattle.html,accepted,,1603,31,dedicated
+DEST051,Kulen Waterfall,https://www.visittocambodia.com/2025/10/phnom-kulen-national-park-guide-to.html,accepted,,1604,43,dedicated
+DEST019,Tep Pranam,https://www.visittocambodia.com/2025/10/tep-pranam-guide-to-angkor-thoms-giant.html,accepted,,1476,27,dedicated
+DEST040,Terrace of the Elephants,https://www.visittocambodia.com/2025/10/terrace-of-elephants-angkor-thoms-royal.html,accepted,,1433,13,dedicated
+DEST041,Terrace of the Leper King,https://www.visittocambodia.com/2025/10/terrace-of-leper-king-preah-ponlea.html,accepted,,1485,10,dedicated
+DEST037,Prasat Wat Athvea,https://www.visittocambodia.com/2025/11/wat-athvea-temple-angkor-wats-forgotten.html,accepted,,1467,55,dedicated
+DEST091,Noon Night Market,https://www.walletcambodia.com/noon-night-market/,accepted,,80,2,dedicated
+DEST055,Angkor Centre for Conservation of Biodiversity,https://www.warnasia.org/members/accb/,accepted,,222,6,dedicated

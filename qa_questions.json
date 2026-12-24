@@ -1,0 +1,22 @@
+[
+ {"id":"A01","question":"Who built Angkor Wat?","gold":"Suryavarman II"},
+ {"id":"A02","question":"When was Banteay Srei founded?","gold":"967"},
+ {"id":"A03","question":"Who built the Bayon?","gold":"Jayavarman VII"},
+ {"id":"A04","question":"Who built Ta Prohm?","gold":"Jayavarman VII"},
+ {"id":"A05","question":"Who built Lolei?","gold":"Yasovarman"},
+ {"id":"A06","question":"Who built Phnom Bakheng?","gold":"Yasovarman"},
+ {"id":"A07","question":"Who built Pre Rup?","gold":"Rajendravarman"},
+ {"id":"A08","question":"Who built Banteay Kdei?","gold":"Jayavarman VII"},
+ {"id":"A09","question":"Who built Neak Pean?","gold":"Jayavarman VII"},
+ {"id":"A10","question":"Who built the Baphuon?","gold":"Udayadityavarman"},
+ {"id":"A11","question":"Who built Ta Keo?","gold":"Jayavarman V"},
+ {"id":"A12","question":"Who built the East Mebon?","gold":"Rajendravarman"},
+ {"id":"A13","question":"Who built Preah Khan?","gold":"Jayavarman VII"},
+ {"id":"A14","question":"Who started the Cambodia Landmine Museum?","gold":"Aki Ra"},
+ {"id":"A15","question":"What do the rats at APOPO detect?","gold":"landmine"},
+ {"id":"A16","question":"How much is a one-day Angkor Pass?","gold":"37"},
+ {"id":"A17","question":"How long is the three-day Angkor Pass valid?","gold":"7 days|seven days|within 7"},
+ {"id":"A18","question":"When was Preah Ko dedicated?","gold":"879"},
+ {"id":"A19","question":"What is Kbal Spean known for?","gold":"thousand lingas|1000 lingas|1,000 lingas|Sahasralinga"},
+ {"id":"A20","question":"What is Wat Thmei known for?","gold":"Khmer Rouge|killing field|skull"}
+]

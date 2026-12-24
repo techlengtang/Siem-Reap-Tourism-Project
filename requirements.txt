@@ -1,0 +1,11 @@
+requests
+beautifulsoup4
+lxml
+pandas
+openpyxl
+trafilatura
+pypdf
+ddgs
+nltk
+fastapi
+uvicorn

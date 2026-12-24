@@ -1,0 +1,35 @@
+destination_id,destination_name,category,status
+DEST023,Ta Nei Temple,Temple and Archaeological Site,5 URLs added in extra_urls.csv
+DEST031,Chau Srei Vibol,Temple and Archaeological Site,needs URLs
+DEST032,Phnom Bok Temple,Temple and Archaeological Site,needs URLs
+DEST035,Krol Ko Temple,Temple and Archaeological Site,needs URLs
+DEST036,Banteay Ampil,Temple and Archaeological Site,needs URLs
+DEST042,Victory Gate of Angkor Thom,Historical Landmark,needs URLs
+DEST044,West Baray,Historical Landmark,needs URLs
+DEST045,Spean Praptos Ancient Bridge,Historical Landmark,needs URLs
+DEST047,Peung Tbal Rock Carvings,Historical Landmark,needs URLs
+DEST048,Peung Komnou Rock Reliefs,Historical Landmark,needs URLs
+DEST049,Phnom Dei,Historical Landmark,needs URLs
+DEST052,Kbal Spean,Natural Attraction,needs URLs
+DEST056,Trav Kod Lake,Natural Attraction,needs URLs
+DEST057,Boeng Pearaing Bird Sanctuary,Natural Attraction,needs URLs
+DEST058,Angkor Wildlife and Aquarium,Natural Attraction,needs URLs
+DEST060,Angkor Green Gardens Park,Natural Attraction,needs URLs
+DEST061,Prey Kbal Teuk Community Forest,Natural Attraction,needs URLs
+DEST063,Anlong Thom Community-Based Eco-Tourism,Village and Community Tourism,needs URLs
+DEST069,Bakong My Village,Village and Community Tourism,needs URLs
+DEST073,War Museum Cambodia,Museum and Cultural Heritage,needs URLs
+DEST076,Wat Thmei Killing Fields Memorial,Museum and Cultural Heritage,needs URLs
+DEST079,Wat Bo,Religious Site,needs URLs
+DEST080,Wat Preah Prom Rath,Religious Site,needs URLs
+DEST082,Wat Svay Romeat,Religious Site,needs URLs
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,Religious Site,needs URLs
+DEST086,Artisans Angkor City Workshops,Arts and Cultural Experience,needs URLs
+DEST089,Angkor Night Market,Market and Shopping,needs URLs
+DEST091,Noon Night Market,Market and Shopping,needs URLs
+DEST095,Angkor Eye Ferris Wheel,Other,needs URLs
+DEST096,Angkor Zipline,Other,needs URLs
+DEST097,Siem Reap Riverfront and Colonial Quarter,Other,needs URLs
+DEST098,Royal Independence Gardens,Other,needs URLs
+DEST099,Heritage Walk,Other,needs URLs
+DEST100,Royal Residence of Siem Reap,Other,needs URLs

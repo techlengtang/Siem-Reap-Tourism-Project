@@ -1,0 +1,87 @@
+[
+ {
+  "id": "H01",
+  "question": "Who built Thommanon?",
+  "gold": "Suryavarman II"
+ },
+ {
+  "id": "H02",
+  "question": "Who built Banteay Samre?",
+  "gold": "Suryavarman II"
+ },
+ {
+  "id": "H03",
+  "question": "Who built the West Baray?",
+  "gold": "Suryavarman I|Udayadityavarman"
+ },
+ {
+  "id": "H04",
+  "question": "When was Lolei built?",
+  "gold": "893"
+ },
+ {
+  "id": "H05",
+  "question": "When was East Mebon built?",
+  "gold": "952"
+ },
+ {
+  "id": "H06",
+  "question": "How much is a three-day Angkor Pass?",
+  "gold": "62"
+ },
+ {
+  "id": "H08",
+  "question": "What is Phare Ponleu Selpak?",
+  "gold": "arts school|school"
+ },
+ {
+  "id": "H09",
+  "question": "What does APOPO train rats to find?",
+  "gold": "mine|tuberculosis"
+ },
+ {
+  "id": "H10",
+  "question": "Who built Prasat Suor Prat?",
+  "gold": "Jayavarman VII"
+ },
+ {
+  "id": "H11",
+  "question": "Who built the Terrace of the Elephants?",
+  "gold": "Jayavarman VII"
+ },
+ {
+  "id": "H12",
+  "question": "Who was Aki Ra?",
+  "gold": "landmine|Khmer Rouge|child soldier"
+ },
+ {
+  "id": "H13",
+  "question": "When was Phnom Bakheng built?",
+  "gold": "907|889|9th century|ninth"
+ },
+ {
+  "id": "H14",
+  "question": "Who founded Banteay Srei?",
+  "gold": "Yajnavaraha|courtier|dignitary"
+ },
+ {
+  "id": "H15",
+  "question": "What time does Angkor Wat open for sunrise?",
+  "gold": "5:00|5:30|5 a\\.?m|5 AM|05:00"
+ },
+ {
+  "id": "H16",
+  "question": "Who built Preah Palilay?",
+  "gold": "Jayavarman VII|Jayavarman|Suryavarman"
+ },
+ {
+  "id": "H17",
+  "question": "When was Pre Rup built?",
+  "gold": "961|10th century|tenth"
+ },
+ {
+  "id": "H18",
+  "question": "Who built the Baksei Chamkrong?",
+  "gold": "Harshavarman|Rajendravarman|Yasovarman"
+ }
+]

@@ -1,0 +1,18 @@
+﻿answer,answered,confidence,correct,id,mode,question,retrieved,supported
+Thommanon was built by King Suryavarman II around the same time as Angkor Wat in the 12th century. [1],True,high,True,H01,llm,Who built Thommanon?,True,False
+"Based on the passage, Banteay Samre was built during the 12th century, most likely during the first half of the reign of Suryavarman II (c. 1113–1150). [1]",True,high,True,H02,llm,Who built Banteay Samre?,True,False
+"The West Baray was built by the great king, Suryavarman I, during whose reign the whole Angkor Empire was greatly expanded. This construction was finished in the second half of the 11th century by king Udayadityavarman II, who built, in the centre of the West Baray, a small temple called West Mebon on an island where the bronze statue of the ‘Reclining Vishnu’ was found. [1]",True,high,True,H03,llm,Who built the West Baray?,True,True
+Lolei was built in 893 AD by King Yasovarman I. [1],True,high,True,H04,llm,When was Lolei built?,True,False
+East Mebon was built in 952 AD by King Rajendravarman II. [1],True,high,True,H05,llm,When was East Mebon built?,True,True
+A three-day Angkor Pass costs $72. [1],True,high,False,H06,llm,How much is a three-day Angkor Pass?,True,True
+"Phare Ponleu Selpak is a non-profit arts school located in Battambang, Cambodia, established by survivors of the Khmer Rouge camps. It provides support to children, youth, and the surrounding communities through artistic, educational, social, and community outreach programs. [1]",True,high,True,H08,llm,What is Phare Ponleu Selpak?,True,True
+APOPO trains African Giant Pouched Rats to find landmines and unexploded ordnance. [1],True,high,True,H09,llm,What does APOPO train rats to find?,True,False
+"[1] Prasat Suor Prat was built by King Jayavarman VII or King Indravarman II, with some historians suggesting it could have been built by King Indravarman II.",True,high,True,H10,llm,Who built Prasat Suor Prat?,True,True
+"The Terrace of the Elephants was built by the great king Jayavarman VII in the late 12th century as part of his new capital city, Angkor Thom. [1]",True,high,True,H11,llm,Who built the Terrace of the Elephants?,True,True
+Aki Ra was a former child soldier who later became a demining specialist and established the Cambodian Landmine Museum and Relief Facility. [1],True,high,True,H12,llm,Who was Aki Ra?,True,True
+Phnom Bakheng was built in the 9th–10th century (907 AD). [1],True,high,True,H13,llm,When was Phnom Bakheng built?,True,True
+Banteay Srei was founded by an important dignitary who served during the reign of Rajendravarman and then in the reign of Jayavarman V. [1],True,high,True,H14,llm,Who founded Banteay Srei?,True,True
+"[1] ""Angkor Wat"" in 1992 was named a UNESCO World Heritage site. Although visitors to Angkor Wat numbered in just the few thousands at the time, the landmark now welcomes some 500,000 visitors each year—many of whom arrive early in the morning to capture images of the sunrise over what still is a very magical, spiritual place.",True,high,False,H15,llm,What time does Angkor Wat open for sunrise?,False,False
+Preah Palilay was built in the late 9th or early 10th century. [1],True,high,False,H16,llm,Who built Preah Palilay?,True,False
+Pre Rup was built in the 10th century during the rule of King Rajendravarman II. [1],True,high,True,H17,llm,When was Pre Rup built?,True,True
+"Baksei Chamkrong was built by King Harshavarman I, who commissioned the temple as an ancestral temple dedicated to the memory of his mother and father. [1]",True,high,True,H18,llm,Who built the Baksei Chamkrong?,True,True

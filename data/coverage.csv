@@ -1,0 +1,101 @@
+destination_id,destination_name,accepted_docs,linked_docs,needs_more_sources
+DEST001,Angkor Wat,6,0,False
+DEST002,Bayon Temple,6,0,False
+DEST003,Ta Prohm Temple,6,0,False
+DEST004,Baphuon Temple,7,0,False
+DEST005,Preah Khan Temple,6,0,False
+DEST006,Phnom Bakheng,6,0,False
+DEST007,Banteay Kdei,6,0,False
+DEST008,Neak Pean,8,0,False
+DEST009,Ta Som Temple,6,0,False
+DEST010,East Mebon,5,0,False
+DEST011,Pre Rup Temple,9,0,False
+DEST012,Phimeanakas,6,0,False
+DEST013,Ta Keo Temple,7,0,False
+DEST014,Thommanon,6,0,False
+DEST015,Chau Say Tevoda,6,1,False
+DEST016,Prasat Kravan,9,0,False
+DEST017,Baksei Chamkrong,7,0,False
+DEST018,Preah Palilay,7,0,False
+DEST019,Tep Pranam,6,0,False
+DEST020,Prasat Suor Prat,7,0,False
+DEST021,Banteay Prei,6,0,False
+DEST022,Prasat Prei,6,0,False
+DEST023,Ta Nei Temple,5,0,False
+DEST024,West Mebon,7,0,False
+DEST025,Banteay Srei Temple,8,0,False
+DEST026,Beng Mealea Temple,3,0,False
+DEST027,Bakong Temple,6,0,False
+DEST028,Preah Ko Temple,7,0,False
+DEST029,Lolei Temple,6,1,False
+DEST030,Banteay Samre,6,0,False
+DEST031,Chau Srei Vibol,11,0,False
+DEST032,Phnom Bok Temple,7,0,False
+DEST033,Phnom Krom Temple,9,1,False
+DEST034,Prasat Tor,2,0,True
+DEST035,Krol Ko Temple,7,0,False
+DEST036,Banteay Ampil,5,0,False
+DEST037,Prasat Wat Athvea,6,0,False
+DEST038,Angkor Thom,3,0,False
+DEST039,Srah Srang,9,0,False
+DEST040,Terrace of the Elephants,7,0,False
+DEST041,Terrace of the Leper King,8,0,False
+DEST042,Victory Gate of Angkor Thom,7,0,False
+DEST043,South Gate of Angkor Thom,4,0,False
+DEST044,West Baray,6,0,False
+DEST045,Spean Praptos Ancient Bridge,5,0,False
+DEST046,Srah Damrei Elephant Rock Sculptures,4,0,False
+DEST047,Peung Tbal Rock Carvings,2,0,True
+DEST048,Peung Komnou Rock Reliefs,4,0,False
+DEST049,Phnom Dei,3,0,False
+DEST050,Phnom Kulen National Park,8,0,False
+DEST051,Kulen Waterfall,6,2,False
+DEST052,Kbal Spean,7,0,False
+DEST053,Kulen Elephant Forest,6,0,False
+DEST054,Banteay Srei Butterfly Centre,3,0,False
+DEST055,Angkor Centre for Conservation of Biodiversity,8,0,False
+DEST056,Trav Kod Lake,3,0,False
+DEST057,Boeng Pearaing Bird Sanctuary,4,0,False
+DEST058,Angkor Wildlife and Aquarium,8,0,False
+DEST059,Angkor Botanical Garden,9,0,False
+DEST060,Angkor Green Gardens Park,4,0,False
+DEST061,Prey Kbal Teuk Community Forest,1,0,True
+DEST062,Chang Kran Roi,2,0,True
+DEST063,Anlong Thom Community-Based Eco-Tourism,3,0,False
+DEST064,Preah Dak Traditional Noodle Village,5,0,False
+DEST065,Kampong Phluk,9,0,False
+DEST066,Chong Kneas,10,0,False
+DEST067,Kampong Khleang,7,0,False
+DEST068,Me Chrey,5,0,False
+DEST069,Bakong My Village,3,2,False
+DEST070,Angkor National Museum,7,0,False
+DEST071,Preah Norodom Sihanouk-Angkor Museum,4,0,False
+DEST072,Cambodia Landmine Museum,6,0,False
+DEST073,War Museum Cambodia,7,0,False
+DEST074,MGC Asian Traditional Textiles Museum,6,0,False
+DEST075,APOPO Visitor Center,7,0,False
+DEST076,Wat Thmei Killing Fields Memorial,6,0,False
+DEST077,Tani Ceramics Museum,5,0,False
+DEST078,Preah Ang Thom,3,0,False
+DEST079,Wat Bo,7,0,False
+DEST080,Wat Preah Prom Rath,7,0,False
+DEST081,Wat Damnak,6,0,False
+DEST082,Wat Svay Romeat,5,0,False
+DEST083,Preah Ang Chek Preah Ang Chorm Shrine,7,0,False
+DEST084,"Phare, The Cambodian Circus",8,0,False
+DEST085,Angkor Silk Farm,8,1,False
+DEST086,Artisans Angkor City Workshops,9,0,False
+DEST087,Prolung Khmer Pottery and Weaving Centre,2,0,True
+DEST088,Old Market (Phsar Chas),9,0,False
+DEST089,Angkor Night Market,6,0,False
+DEST090,Made in Cambodia Market,9,0,False
+DEST091,Noon Night Market,5,0,False
+DEST092,Phsar Leu Thom Thmey,5,0,False
+DEST093,Kandal Village Boutique and Art District,5,0,False
+DEST094,Road 60 Night Market,7,0,False
+DEST095,Angkor Eye Ferris Wheel,7,0,False
+DEST096,Angkor Zipline,7,0,False
+DEST097,Siem Reap Riverfront and Colonial Quarter,0,0,True
+DEST098,Royal Independence Gardens,7,0,False
+DEST099,Heritage Walk,2,0,True
+DEST100,Royal Residence of Siem Reap,0,1,True

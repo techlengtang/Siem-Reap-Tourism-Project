@@ -1,0 +1,31 @@
+﻿row,qid,doc_id,destination,old_rel,new_rel,reason
+77,Q17,DEST086-D6,Artisans Angkor City Workshops,2,3,Artisans Angkor craft centre has a retail side (passage mentions retail opening) - a place to buy artisan crafts
+79,Q17,DEST086-D9,Artisans Angkor City Workshops,2,3,Artisans Angkor visitor guide says where the main workshops are (Stung Thmey St.)
+84,Q21,DEST030-D1,Banteay Samre,0,2,Banteay Samre: described as famous for its pink sandstone (text after char 340)
+91,Q21,DEST004-D3,Baphuon Temple,1,2,Baphuon: carvings of mythological scenes in sandstone
+95,Q21,DEST049-D3,Phnom Dei,0,1,Mentions Banteay Srei's pink sandstone only in passing
+97,Q21,DEST028-D5,Preah Ko Temple,0,1,"Preah Ko carvings include Nandi (Shiva's bull); brick/red sandstone, not pink"
+103,Q02,DEST007-D3,Banteay Kdei,2,3,"States Banteay Kdei was built by Jayavarman VII and refers to his other temples (Ta Prohm, Preah Khan)"
+112,Q02,DEST035-D3,Krol Ko Temple,1,2,Krol Ko page states JVII built it (text after char 340)
+163,Q14,DEST073-D6,War Museum Cambodia,1,2,War Museum has landmine displays (text after char 340)
+175,Q18,DEST024-D7,West Mebon,1,2,West Mebon page dates the island temple in the West Baray to the 11th century under Suryavarman I / Udayadityavarman II
+176,Q18,DEST024-D3,West Mebon,1,2,"West Mebon page: temple at the centre of the West Baray, the largest reservoir at Angkor"
+177,Q18,DEST024-D1,West Mebon,1,2,"Gives West Baray size (8 x 2.2 km) and ~11th-century date through West Mebon, but is about the temple"
+181,Q22,DEST058-D5,Angkor Wildlife and Aquarium,0,1,Mentions ancient bridges along RN6 (Spean Praptos is on this road)
+192,Q22,DEST033-D1,Phnom Krom Temple,0,1,"Mentions stone quarried on Phnom Krom, but not in Kampong Kdei"
+214,Q03,DEST003-D6,Ta Prohm Temple,1,2,Ta Prohm: page says ~1 km east of Angkor Thom
+221,Q03,DEST042-D7,Victory Gate of Angkor Thom,0,1,"Victory Gate is a historic gate of Angkor Thom, not a temple; same grade as the other Victory Gate pages"
+234,Q07,DEST050-D6,Phnom Kulen National Park,1,2,Names both the waterfall and the River of a Thousand Lingas as what the Kulen ticket covers; no description
+260,Q15,DEST031-D7,Chau Srei Vibol,1,2,Page tags the temple as Shiva-dedicated (text after char 340)
+262,Q15,DEST035-D6,Krol Ko Temple,2,0,"FACT CHECK: page says Krol Ko is dedicated to Shiva, but APSARA and other pages in the corpus say it is a Buddhist temple of Jayavarman VII"
+263,Q15,DEST029-D6,Lolei Temple,1,2,Page tags the temple as Shiva-dedicated (text after char 340)
+264,Q15,DEST033-D5,Phnom Krom Temple,1,2,"Phnom Krom: three shrines to the Hindu trinity (Shiva, Vishnu, Brahma)"
+268,Q15,DEST028-D5,Preah Ko Temple,0,2,"Preah Ko: the Sacred Bull is Nandi, Shiva's mount (text after char 340)"
+273,Q19,DEST072-D5,Cambodia Landmine Museum,3,2,Landmine Museum covers the conflict legacy (the founder was a Khmer Rouge child soldier) but is not mainly about the Khmer Rouge story
+276,Q19,DEST037-D3,Prasat Wat Athvea,0,1,Mentions the temple survived the Khmer Rouge years unharmed; not the story of the period
+311,Q04,DEST023-D3,Ta Nei Temple,1,2,Ta Nei is a Khmer temple in the Angkor park: a destination related to Khmer architecture
+312,Q04,DEST080-D3,Wat Preah Prom Rath,1,2,Page describes Khmer Buddhist stupas and structures
+330,Q08,DEST094-D1,Road 60 Night Market,1,2,Road 60 market page lists handicrafts among souvenirs (text after char 340)
+336,Q12,DEST049-D1,Phnom Dei,0,1,"Mentions smiling faces of the Angkor Thom gate, very incidental"
+352,Q16,DEST058-D2,Angkor Wildlife and Aquarium,1,2,"Booking page of a wildlife park: tells where to see (captive) wildlife, but gives only prices"
+373,Q20,DEST031-D11,Chau Srei Vibol,0,1,'Real Angkor adventure' = exploring ruins; marginal
